@@ -74,12 +74,12 @@ export default function RizzCard({ rizz, isGenerating, category }) {
           <div className="flex-shrink-0 w-7 h-7 mt-0.5 rounded-full bg-brand/10 flex items-center justify-center">
             <span className="text-[9px] font-mono font-bold text-brand">Y</span>
           </div>
-          <p className="text-dark font-malayalam text-[17px] leading-relaxed pt-0.5">{rizz.setup}</p>
+          <p className="text-dark font-sans text-base md:text-lg leading-relaxed pt-0.5">{rizz.setup}</p>
         </div>
         
         {/* Reply */}
         <div className="flex gap-3 justify-end">
-          <p className="text-dark/35 font-malayalam text-sm italic leading-relaxed pt-0.5 text-right">{rizz.expected_reply}</p>
+          <p className="text-dark/40 font-sans text-sm italic leading-relaxed pt-0.5 text-right">{rizz.expected_reply}</p>
           <div className="flex-shrink-0 w-7 h-7 mt-0.5 rounded-full bg-black/[0.03] flex items-center justify-center">
             <span className="text-[9px] font-mono font-bold text-dark/20">T</span>
           </div>
@@ -90,7 +90,7 @@ export default function RizzCard({ rizz, isGenerating, category }) {
           <div className="flex-shrink-0 w-7 h-7 mt-0.5 rounded-full bg-brand flex items-center justify-center shadow-[0_2px_8px_rgba(0,102,255,0.25)]">
             <span className="text-[9px] font-mono font-bold text-white">Y</span>
           </div>
-          <p className="text-brand font-malayalam text-xl md:text-2xl leading-tight font-bold pt-0.5">
+          <p className="text-brand font-sans text-xl md:text-2xl leading-tight font-bold pt-0.5">
             {rizz.punchline}
           </p>
         </div>

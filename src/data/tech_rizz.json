@@ -1,256 +1,256 @@
 {
-  "category": "tech_rizz",
+  "category": "tech rizz",
   "format": "conversational",
   "lines": [
     {
-      "setup": "നീ Next.js ആണോ?",
-      "expected_reply": "അതെന്താ അങ്ങനെ ഒരു ചോദ്യം?",
-      "punchline": "കാരണം നിന്നെ കണ്ടപ്പോൾ തൊട്ട് my heart is doing server-side rendering."
+      "setup": "Are you Siri?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you autocomplete me."
     },
     {
-      "setup": "നിന്റെ മനസ്സിൽ Linux Mint ആണോ ഓടുന്നത്?",
-      "expected_reply": "അല്ലല്ലോ, എന്താ?",
-      "punchline": "കാരണം you are running smoothly in my head without a single crash."
+      "setup": "Are you a charger?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I'm dying without you."
     },
     {
-      "setup": "നിന്റെ വോയിസ് ഒരു API ആണോ?",
-      "expected_reply": "എന്താ അങ്ങനെ?",
-      "punchline": "കാരണം അത് കേൾക്കുമ്പോൾ എന്റെ ഡാറ്റ എല്ലാം ഓട്ടോമാറ്റിക്കായി അപ്‌ഡേറ്റ് ആകുന്നു."
+      "setup": "Wanna be Minecraft without the craft?",
+      "expected_reply": "What's that?",
+      "punchline": "Mine."
     },
     {
-      "setup": "നീ ഒരു 5G നെറ്റ്‌വർക്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ കണ്ടാൽ ഉടൻ എന്റെ സ്പീഡ് കൂടുന്നു."
+      "setup": "Are you a keyboard?",
+      "expected_reply": "Why?",
+      "punchline": "Because you might just be my type."
     },
     {
-      "setup": "നിന്റെ പാസ്‌വേഡ് എന്റെ പേര് ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം നിന്റെ ഹൃദയത്തിലേക്ക് ലോഗിൻ ചെയ്യാൻ ഞാൻ എപ്പോഴും നോക്കുന്നുണ്ട്."
+      "setup": "Are you a Wi-Fi router?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I'm feeling a strong connection."
     },
     {
-      "setup": "നീ ഒരു ലൂപ്പ് ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം നീ എന്റെ മനസ്സിൽ ഇങ്ങനെ കറങ്ങിക്കൊണ്ടേ ഇരിക്കുകയാണ്."
+      "setup": "Is your name Google?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you have everything I've been searching for."
     },
     {
-      "setup": "നിന്റെ സ്നേഹം ഒരു പ്രൈമറി കീ ആണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "കാരണം നീ ഉണ്ടെങ്കിൽ മാത്രമേ എന്റെ ഡാറ്റാബേസിന് ഒരു പൂർണ്ണത ഉണ്ടാവൂ."
+      "setup": "Are you a database?",
+      "expected_reply": "Why?",
+      "punchline": "Because you've got my primary key."
     },
     {
-      "setup": "നീ ഒരു ഗിറ്റ് പുഷ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എന്റെ ജീവിതത്തിലേക്ക് വരുന്നത് ഒരു പോസിറ്റീവ് ചെയ്ഞ്ച് ആണ്."
+      "setup": "Are you a git commit?",
+      "expected_reply": "No.",
+      "punchline": "Because you make my life look so much better."
     },
     {
-      "setup": "നിന്റെ ചിരി ഒരു കംപൈലർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം അത് എന്റെ എല്ലാ സങ്കടങ്ങളും എറർ ഇല്ലാതെ മാറ്റുന്നു."
+      "setup": "Are you made of copper and tellurium?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you are Cu-Te."
     },
     {
-      "setup": "നീ ഒരു പ്രോഗ്രാമിംഗ് ലാംഗ്വേജ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ മനസ്സിലാക്കാൻ എനിക്ക് ഒരുപാട് ഇഷ്ടമാണ്."
+      "setup": "Are you a Loop?",
+      "expected_reply": "Why?",
+      "punchline": "Because you keep running through my head."
     },
     {
-      "setup": "നിനക്ക് ക്ലൗഡ് സ്റ്റോറേജ് ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "എന്റെ ജീവിതകാലത്തെ മുഴുവൻ സ്നേഹവും എനിക്ക് നിന്നിൽ സ്റ്റോർ ചെയ്യാൻ പറ്റുമോ?"
+      "setup": "Are you CSS?",
+      "expected_reply": "No.",
+      "punchline": "Because you've got style."
     },
     {
-      "setup": "നീ ഒരു ഡിഫോൾട്ട് ബ്രൗസർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം ഞാൻ എപ്പോഴും നിന്നെയാണ് സെർച്ച് ചെയ്യുന്നത്."
+      "setup": "Is your heart a server?",
+      "expected_reply": "No, why?",
+      "punchline": "Because it's never down when I need it."
     },
     {
-      "setup": "നിനക്ക് റാം (RAM) കൂടുതലാണോ?",
-      "expected_reply": "അറിയില്ല.",
-      "punchline": "കാരണം നീ എന്റെ സ്മരണകളിൽ സ്പീഡായി ഓടിക്കൊണ്ടിരിക്കുകയാണ്."
+      "setup": "Are you a compiler?",
+      "expected_reply": "No.",
+      "punchline": "Because you compile all my syntax errors into love."
     },
     {
-      "setup": "നീ ഒരു ജാവസ്ക്രിപ്റ്റ് ഫ്രെയിംവർക്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ ഓരോ ദിവസവും എന്നെ പുതിയതായി അത്ഭുതപ്പെടുത്തുന്നു."
+      "setup": "Are you 5G?",
+      "expected_reply": "Why?",
+      "punchline": "Because you're lightning fast at making my heart beat."
     },
     {
-      "setup": "നിനക്ക് ഫയർവാൾ ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "എങ്കിലും നിന്റെ ഹൃദയത്തിലേക്ക് നുഴഞ്ഞു കയറാൻ ഞാൻ എന്നും ശ്രമിക്കും."
+      "setup": "Are you a cloud service?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to backup my future with you."
     },
     {
-      "setup": "നീ ഒരു സിപിയു (CPU) ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീയാണ് എന്റെ ജീവിതത്തിന്റെ മെയിൻ പ്രോസസ്സർ."
+      "setup": "Are you a dark mode switch?",
+      "expected_reply": "Why?",
+      "punchline": "Because you bring light into my darkest nights."
     },
     {
-      "setup": "നിനക്ക് അൺലിമിറ്റഡ് ഡാറ്റ ഉണ്ടോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്നോടുള്ള എന്റെ പ്രണയവും അതുപോലെ തീരാത്തതാണ്."
+      "setup": "Are you a firewall?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you block all my worries."
     },
     {
-      "setup": "നീ ഒരു ക്യു ആർ കോഡ് (QR Code) ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "എങ്കിലും നിന്നെ സ്കാൻ ചെയ്താൽ എനിക്ക് പ്രണയത്തിന്റെ വലിയൊരു ലോകം കാണാം."
+      "setup": "Are you a QR code?",
+      "expected_reply": "Why?",
+      "punchline": "Because I just want to scan your face."
     },
     {
-      "setup": "നിനക്ക് ഒഎസ് (OS) അപ്‌ഡേറ്റ് വന്നോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "സാരമില്ല, നിന്റെ കൂടെ ഇരുന്നാൽ എന്റെ സിസ്റ്റം എപ്പോഴും ലേറ്റസ്റ്റ് ആയിരിക്കും."
+      "setup": "Are you an OS update?",
+      "expected_reply": "No.",
+      "punchline": "Because you improve my performance every day."
     },
     {
-      "setup": "നീ ഒരു ഫൈബർ ഒപ്റ്റിക് കേബിൾ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീയാണ് എന്റെ ജീവിതത്തിലേക്ക് വെളിച്ചം എത്തിക്കുന്നത്."
+      "setup": "Are you Bluetooth?",
+      "expected_reply": "Why?",
+      "punchline": "Because we're perfectly paired."
     },
     {
-      "setup": "നിനക്ക് ഒരു മെമ്മറി കാർഡ് വേണോ?",
-      "expected_reply": "എന്തിന്?",
-      "punchline": "നമ്മുടെ മനോഹരമായ നിമിഷങ്ങൾ എല്ലാം സേവ് ചെയ്തു വെക്കാൻ."
+      "setup": "Are you a PDF?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you are read-only-perfect."
     },
     {
-      "setup": "നീ ഒരു ഡൊമെയ്ൻ നെയിം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എന്റേത് മാത്രമാണെന്ന് എനിക്ക് ഉറപ്പിക്കണം."
+      "setup": "Are you a power bank?",
+      "expected_reply": "Why?",
+      "punchline": "Because you recharge my soul when I'm low."
     },
     {
-      "setup": "നിനക്ക് ബ്ലൂടൂത്ത് കണക്ഷൻ കിട്ടിയോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "സാരമില്ല, നമ്മുടെ ഹൃദയങ്ങൾ തമ്മിൽ ഇപ്പോൾ തന്നെ നല്ലൊരു പെയറിങ് ഉണ്ട്."
+      "setup": "Are you a CPU?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're the main processor of my thoughts."
     },
     {
-      "setup": "നീ ഒരു പിഡിഎഫ് (PDF) ഫയൽ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ എഡിറ്റ് ചെയ്യേണ്ടതില്ല, നീ പെർഫെക്റ്റ് ആണ്."
+      "setup": "Are you an API?",
+      "expected_reply": "Why?",
+      "punchline": "Because you update my feelings instantly."
     },
     {
-      "setup": "നിനക്ക് ടച്ച് സ്ക്രീൻ ഉണ്ടോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "പക്ഷെ നിന്റെ ചിരി കണ്ടാൽ എന്റെ ഹൃദയം സെൻസിറ്റീവ് ആകുന്നു."
+      "setup": "Are you an emoji?",
+      "expected_reply": "No.",
+      "punchline": "Because you express everything I feel."
     },
     {
-      "setup": "നീ ഒരു പവർ ബാങ്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം ഞാൻ ഡൗൺ ആവുമ്പോൾ നീ എനിക്ക് ചാർജ് നൽകുന്നു."
+      "setup": "Are you Amazon Prime?",
+      "expected_reply": "Why?",
+      "punchline": "Because you deliver happiness instantly."
     },
     {
-      "setup": "നിനക്ക് ഡാർക്ക് മോഡ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എന്റെ ഇരുണ്ട ജീവിതത്തിൽ നീ ഒരു ബ്രൈറ്റ് മോഡ് ആയി വന്നു."
+      "setup": "Are you a graphics card?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you make my world look HD."
     },
     {
-      "setup": "നീ ഒരു സെർവർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എപ്പോഴും അവൈലബിൾ ആണ്, ഒരിക്കലും ഡൗൺ ആവില്ല."
+      "setup": "Are you a robot?",
+      "expected_reply": "No.",
+      "punchline": "Because you've got mechanical grace."
     },
     {
-      "setup": "നിനക്ക് ബാക്കപ്പ് ഉണ്ടോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "സാരമില്ല, നിന്നെ ഞാൻ എപ്പോഴും കണ്ണിലെ കൃഷ്ണമണി പോലെ കാത്തുസൂക്ഷിക്കും."
+      "setup": "Are you a command prompt?",
+      "expected_reply": "Why?",
+      "punchline": "Because you control my terminal."
     },
     {
-      "setup": "നീ ഒരു ഇമോജി ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ ഇല്ലാതെ എനിക്ക് ഫീലിംഗ്സ് എക്സ്പ്രസ്സ് ചെയ്യാൻ പറ്റുന്നില്ല."
+      "setup": "Are you iCloud?",
+      "expected_reply": "No.",
+      "punchline": "Because all my memories are saved in you."
     },
     {
-      "setup": "നിനക്ക് ആമസോൺ പ്രൈം ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "എന്റെ സ്നേഹം ഡെലിവർ ചെയ്യാൻ എനിക്ക് ഒരു സെക്കൻഡ് പോലും വേണ്ട."
+      "setup": "Are you a ping command?",
+      "expected_reply": "Why?",
+      "punchline": "Because you always respond."
     },
     {
-      "setup": "നീ ഒരു ഓഡിയോ ജാക്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നമ്മുടെ കണക്ഷൻ വയർലെസ്സ് ആണ്, ഹൃദയങ്ങൾ തമ്മിലുള്ളതാണ്."
+      "setup": "Are you a keyboard shortcut?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you save my time."
     },
     {
-      "setup": "നിനക്ക് ഗ്രാഫിക്സ് കാർഡ് ഉണ്ടോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "കാരണം നിന്നെ കാണുമ്പോൾ എന്റെ ലോകം ഫുൾ എച്ച് ഡി (Full HD) ആണ്."
+      "setup": "Are you a signal booster?",
+      "expected_reply": "Why?",
+      "punchline": "Because you raise my spirits."
     },
     {
-      "setup": "നീ ഒരു റോബോട്ട് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം റോബോട്ടുകൾക്ക് നിന്റെ അത്രയും വികാരം ഉണ്ടാവില്ല."
+      "setup": "Are you a captcha?",
+      "expected_reply": "No.",
+      "punchline": "Because you prove I'm human when I'm around you."
     },
     {
-      "setup": "നിനക്ക് സ്പാം മെയിൽ വരാറുണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "സാരമില്ല, എന്റെ ഹൃദയത്തിലെ പ്രണയം എന്നും പ്രൈമറി ഇൻബോക്സിൽ ഉണ്ടാവും."
+      "setup": "Are you Bitcoin?",
+      "expected_reply": "Why?",
+      "punchline": "Because your value keeps going up."
     },
     {
-      "setup": "നീ ഒരു കമാൻഡ് പ്രോംപ്റ്റ് (CMD) ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ പറയുന്നതെല്ലാം അനുസരിക്കാൻ ഞാൻ തയ്യാറാണ്."
+      "setup": "Are you a link?",
+      "expected_reply": "No, why?",
+      "punchline": "Because clicking you leads to a bright future."
     },
     {
-      "setup": "നിനക്ക് ഐ ക്ലൗഡ് (iCloud) ഉണ്ടോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എന്റെ എല്ലാ സന്തോഷങ്ങളും നീ ബാക്കപ്പ് ചെയ്തു വെക്കുമോ?"
+      "setup": "Are you a password manager?",
+      "expected_reply": "Why?",
+      "punchline": "Because you hold the key to my heart."
     },
     {
-      "setup": "നീ ഒരു പിങ് (Ping) കമാൻഡ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എപ്പോഴും റിപ്ലൈ തരുന്നുണ്ട്."
+      "setup": "Are you a thumbnail?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to click you."
     },
     {
-      "setup": "നിനക്ക് റൂട്ടർ ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "നമ്മുടെ സ്നേഹത്തിന്റെ റേഞ്ച് എന്നും ഫുൾ ആയിരിക്കണം."
+      "setup": "Are you a software license?",
+      "expected_reply": "Why?",
+      "punchline": "Because I want a lifetime subscription to you."
     },
     {
-      "setup": "നീ ഒരു മൗസ് പോയിന്റർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എപ്പോഴും എന്റെ കണ്ണുകൾക്ക് മുന്നിൽ തന്നെയുണ്ട്."
+      "setup": "Are you a homepage?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I want to land on you."
     },
     {
-      "setup": "നിനക്ക് കീബോർഡ് ഷോർട്ട്ല്കട്ട് അറിയാമോ?",
-      "expected_reply": "കുറച്ചൊക്കെ.",
-      "punchline": "നിന്നെ എന്റെ ലൈഫിൽ കോപ്പി-പേസ്റ്റ് ചെയ്യാൻ എനിക്ക് ആഗ്രഹമുണ്ട്."
+      "setup": "Are you Javascript?",
+      "expected_reply": "Why?",
+      "punchline": "Because you're dynamic and keep changing my state."
     },
     {
-      "setup": "നീ ഒരു സിഗ്നൽ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ കിട്ടാൻ വേണ്ടി ഞാൻ എന്നും റേഞ്ച് ഉള്ളിടത്ത് നിൽക്കും."
+      "setup": "Are you a cache?",
+      "expected_reply": "No.",
+      "punchline": "Because you store all my favorite memories."
     },
     {
-      "setup": "നിനക്ക് ക്യാപ്‌ച (Captcha) സോൾവ് ചെയ്യാൻ അറിയാമോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എങ്കിൽ നീ ഒരു റോബോട്ട് അല്ലെന്ന് എന്റെ ഹൃദയത്തിന് ഇപ്പോൾ ബോധ്യമായി."
+      "setup": "Are you stack overflow?",
+      "expected_reply": "Why?",
+      "punchline": "Because you have all the answers to my life's bugs."
     },
     {
-      "setup": "നീ ഒരു ബിറ്റ്കോയിൻ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്റെ വാല്യൂ എന്നും കൂടി കൊണ്ടിരിക്കുകയാണ്."
+      "setup": "Are you a bitwise operation?",
+      "expected_reply": "No.",
+      "punchline": "Because you shift my focus."
     },
     {
-      "setup": "നിനക്ക് ഹെഡ്സെറ്റ് ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "നമ്മുടെ സ്നേഹത്തിന്റെ പാട്ട് നമുക്ക് ഒരുമിച്ച് കേൾക്കാം."
+      "setup": "Are you an array?",
+      "expected_reply": "Why?",
+      "punchline": "Because you start at index zero of my priorities."
     },
     {
-      "setup": "നീ ഒരു ലിങ്ക് (Link) ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ ക്ലിക്ക് ചെയ്താൽ എനിക്ക് നല്ലൊരു ഫ്യൂച്ചർ കാണാം."
+      "setup": "Are you a terminal window?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you make me feel like a hacker."
     },
     {
-      "setup": "നിനക്ക് പാസ്‌വേഡ് മാനേജർ ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "എന്റെ ഹൃദയത്തിന്റെ താക്കോൽ ഞാൻ നിനക്ക് തരാം."
+      "setup": "Are you open-source?",
+      "expected_reply": "Why?",
+      "punchline": "Because I want to contribute to your life."
     },
     {
-      "setup": "നീ ഒരു തമ്പ്നൈൽ (Thumbnail) ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ കണ്ടാൽ ഉടൻ എനിക്ക് ക്ലിക്ക് ചെയ്യാൻ തോന്നും."
+      "setup": "Are you a fiber optic?",
+      "expected_reply": "No.",
+      "punchline": "Because you speed up my connections."
     },
     {
-      "setup": "നിനക്ക് സോഫ്റ്റ്വെയർ ലൈസൻസ് ഉണ്ടോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്നേഹത്തിന്റെ ലൈഫ് ടൈം സബ്സ്ക്രിപ്ഷൻ എനിക്ക് തരുമോ?"
+      "setup": "Are you a cookie?",
+      "expected_reply": "Why?",
+      "punchline": "Because you track my heart everywhere."
     },
     {
-      "setup": "നീ ഒരു വെബ്സൈറ്റ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എന്റെ ഹോം പേജ് ആണ്."
+      "setup": "Are you a merge request?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I want to merge our lives."
     }
   ]
 }

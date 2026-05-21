@@ -1,256 +1,256 @@
 {
-  "category": "exam_season",
+  "category": "exam season",
   "format": "conversational",
   "lines": [
     {
-      "setup": "നീ Solid State Physics ആണോ?",
-      "expected_reply": "അല്ല, എന്താ അങ്ങനെ ചോദിച്ചത്?",
-      "punchline": "കാരണം നീ എന്റെ മനസ്സിൽ ഒരു backlog പോലെ കുടുങ്ങി കിടക്കുകയാണ്, and you're the only one I want to clear."
+      "setup": "If you were a triangle...",
+      "expected_reply": "What would I be?",
+      "punchline": "You'd be acute one."
     },
     {
-      "setup": "നിനക്ക് Nuclear energy-യെ പറ്റി വല്ലതും അറിയാമോ?",
-      "expected_reply": "കുറച്ചൊക്കെ. എന്താ?",
-      "punchline": "കാരണം you just caused an absolute meltdown in my heart."
+      "setup": "Are you a loan?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you've got my interest."
     },
     {
-      "setup": "നീ ഒരു question paper ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം നിന്നെ കണ്ടാൽ എനിക്ക് ഒന്നും ഓർമ്മ വരുന്നില്ല."
+      "setup": "Do you have a pencil?",
+      "expected_reply": "Yes, why?",
+      "punchline": "Because I want to erase your exam stress and write our future."
     },
     {
-      "setup": "നീ ഒരു OMR ഷീറ്റ് ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം നിന്നെ മാത്രം കറക്റ്റ് ആയിട്ട് സെലക്ട് ചെയ്യാൻ ആണ് എനിക്ക് എപ്പോഴും തോന്നുന്നത്."
+      "setup": "Are you a math book?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you've got a lot of problems, and I want to solve them all."
     },
     {
-      "setup": "നിനക്ക് ഇൻവിജിലേറ്ററെ പേടിയുണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "സാരമില്ല, എന്റെ ഹൃദയത്തിൽ നിനക്ക് കോപ്പിയടിക്കാൻ ഫുൾ പെർമിഷൻ ഉണ്ട്."
+      "setup": "Do you like science?",
+      "expected_reply": "Yes, why?",
+      "punchline": "Because I've got my ion you."
     },
     {
-      "setup": "നിനക്ക് മാത്‌സ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അല്ല, ഭയങ്കര ബോറാ.",
-      "punchline": "പക്ഷെ നീ എന്റെ ജീവിതത്തിലേക്ക് വന്നാൽ എല്ലാം 'പ്ലസ്' ആയി മാറും."
+      "setup": "Are you a cheat sheet?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're everything I've been looking for during this test."
     },
     {
-      "setup": "നീ ഒരു പീരിയോഡിക് ടേബിൾ ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം നിന്റെ കൂടെ ഇരിക്കുമ്പോൾ എനിക്ക് ഒരു കെമിസ്ട്രി തോന്നുന്നു."
+      "setup": "Do you like history?",
+      "expected_reply": "A little, why?",
+      "punchline": "Because I want to make history with you."
     },
     {
-      "setup": "നിനക്ക് പരീക്ഷ ഹാൾ പേടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "പേടിക്കണ്ട, നിന്റെ കൂടെ ഞാനുണ്ടെങ്കിൽ ഏത് പരീക്ഷയും ഞാൻ ഈസിയായി എഴുതും."
+      "setup": "Are you an exam?",
+      "expected_reply": "No.",
+      "punchline": "Because I've studied you all night."
     },
     {
-      "setup": "നീ ഒരു ബ്ലൂ പെൻ ആണോ?",
-      "expected_reply": "അല്ല, എന്തിനാ?",
-      "punchline": "കാരണം നീ എന്റെ ജീവിതത്തിലെ ഓരോ പേജിലും തെളിഞ്ഞു നിൽക്കുന്നു."
+      "setup": "Are you a library book?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I'm checking you out."
     },
     {
-      "setup": "നിനക്ക് ഇംഗ്ലീഷ് ഗ്രാമർ അറിയാമോ?",
-      "expected_reply": "കുറച്ചൊക്കെ.",
-      "punchline": "എന്റെ ജീവിതത്തിൽ 'I love you' എന്ന വാക്യം കറക്റ്റ് ആയി പൂർത്തിയാക്കാൻ നീ സഹായിക്കുമോ?"
+      "setup": "Are you gravity?",
+      "expected_reply": "No.",
+      "punchline": "Because you're the force keeping me grounded during finals."
     },
     {
-      "setup": "നീ ഒരു ഗൈഡ് ബുക്ക് ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം എല്ലാ ചോദ്യങ്ങൾക്കും ഉള്ള ഉത്തരം നിന്റെ ചിരിയിലുണ്ട്."
+      "setup": "Are you a calculator?",
+      "expected_reply": "No.",
+      "punchline": "Because you solve all my emotional equations."
     },
     {
-      "setup": "നിനക്ക് സപ്ലിമെന്ററി പരീക്ഷകൾ എഴുതാറുണ്ടോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "എങ്കിലും നിന്റെ സ്നേഹത്തിന് വേണ്ടി എത്ര തവണ വേണമെങ്കിലും ഞാൻ പരീക്ഷ എഴുതാൻ തയ്യാറാണ്."
+      "setup": "Do you like geography?",
+      "expected_reply": "Yes.",
+      "punchline": "Because you are the main destination on my map."
     },
     {
-      "setup": "നീ ഒരു തിയറം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ എനിക്ക് തെളിയിച്ചു കാണിക്കാൻ ആഗ്രഹമുണ്ട്."
+      "setup": "Are you a report card?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're getting straight A's in my heart."
     },
     {
-      "setup": "നിനക്ക് പരീക്ഷാ റിസൾട്ട് വരുന്നത് പേടിയാണോ?",
-      "expected_reply": "അതെ, ടെൻഷനാ.",
-      "punchline": "ആ ടെൻഷൻ മാറ്റാൻ നിന്റെ ഒരു ചിരി മാത്രം മതി എനിക്ക്."
+      "setup": "Do you have a highlighter?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're the highlight of my school day."
     },
     {
-      "setup": "നീ ഒരു കാൽക്കുലേറ്റർ ആണോ?",
-      "expected_reply": "അല്ല, എന്തിനാ?",
-      "punchline": "കാരണം എന്റെ ജീവിതത്തിലെ സങ്കടങ്ങൾ എല്ലാം നീ ഡിലീറ്റ് ചെയ്യുന്നു."
+      "setup": "Are you an essay?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to spend hours analyzing every single detail of you."
     },
     {
-      "setup": "നിനക്ക് ഹിസ്റ്ററി ഇഷ്ടമാണോ?",
-      "expected_reply": "അല്ല, അത് മടുപ്പാ.",
-      "punchline": "എങ്കിൽ നമുക്ക് ഒരുമിച്ച് പുതിയൊരു ഹിസ്റ്ററി ഉണ്ടാക്കിയാലോ?"
+      "setup": "Are you a science experiment?",
+      "expected_reply": "No.",
+      "punchline": "Because the reaction between us is explosive."
     },
     {
-      "setup": "നീ ഒരു ലാബ് എക്സ്പിരിമെന്റ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നിൽ നിന്ന് എനിക്ക് കിട്ടുന്ന റിസൾട്ട് എപ്പോഴും പോസിറ്റീവ് ആണ്."
+      "setup": "Are you a school bell?",
+      "expected_reply": "No.",
+      "punchline": "Because you make my heart ring."
     },
     {
-      "setup": "നിനക്ക് ഡയഗ്രം വരയ്ക്കാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എന്റെ ഹൃദയത്തിൽ നിന്റെ ഒരു ചിത്രം എനിക്ക് വരച്ചു തരാമോ?"
+      "setup": "Are you English class?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're my favorite subject."
     },
     {
-      "setup": "നീ ഒരു പാസ് മാർക്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ ഉണ്ടെങ്കിൽ എനിക്ക് ഡിസ്റ്റിങ്ഷൻ കിട്ടും."
+      "setup": "Are you a quiz?",
+      "expected_reply": "No.",
+      "punchline": "Because you've got me second-guessing myself in the best way."
     },
     {
-      "setup": "നിനക്ക് നൈറ്റ് സ്റ്റഡി ചെയ്യാറുണ്ടോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "ആ പഠിക്കുന്ന സമയത്ത് നിനക്ക് കൂട്ടായി എനിക്ക് ഇരിക്കാൻ പറ്റുമോ?"
+      "setup": "Are you a high score?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to achieve you."
     },
     {
-      "setup": "നീ ഒരു റാങ്ക് ഹോൾഡർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "എന്റെ ഹൃദയത്തിൽ എന്നും നിനക്കാണ് ഒന്നാം സ്ഥാനം."
+      "setup": "Are you a desk?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to sit next to you for the rest of the term."
     },
     {
-      "setup": "നിനക്ക് ഹാൾ ടിക്കറ്റ് കിട്ടിയോ?",
-      "expected_reply": "കിട്ടി, എന്താ?",
-      "punchline": "എന്റെ മനസ്സിലേക്ക് കയറാൻ നിനക്ക് പ്രത്യേകിച്ച് ടിക്കറ്റ് ഒന്നും വേണ്ട."
+      "setup": "Are you a diploma?",
+      "expected_reply": "No.",
+      "punchline": "Because I worked hard just to get close to you."
     },
     {
-      "setup": "നീ ഒരു യൂണിഫോം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ ഉണ്ടെങ്കിൽ എല്ലാം ഡിസിപ്ലിൻഡ് ആയിരിക്കും."
+      "setup": "Do you have a book bag?",
+      "expected_reply": "Yes.",
+      "punchline": "Because you carry all my hopes."
     },
     {
-      "setup": "നിനക്ക് മാർക്ക് ലിസ്റ്റ് കാണാൻ പേടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്നേഹത്തിൽ എനിക്ക് എ പ്ലസ് കിട്ടിയാൽ മതി."
+      "setup": "Are you homework?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I should be doing you right now."
     },
     {
-      "setup": "നീ ഒരു ടെക്സ്റ്റ് ബുക്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്റെ ഓരോ പേജും അത്രയ്ക്കും ഇൻട്രസ്റ്റിംഗ് ആണ്."
+      "setup": "Are you a student loan?",
+      "expected_reply": "No.",
+      "punchline": "Because I'll be paying attention to you for a long time."
     },
     {
-      "setup": "നിനക്ക് അവധിക്കാലം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ കൂടെയുള്ള ഓരോ നിമിഷവും എനിക്ക് അവധിക്കാലം പോലെയാണ്."
+      "setup": "Are you a pop quiz?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you caught me completely unprepared."
     },
     {
-      "setup": "നീ ഒരു ഷോർട്ട് നോട്ട് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ പറ്റി എനിക്ക് ഒരുപാട് പറയാനുണ്ട്."
+      "setup": "Are you a dictionary?",
+      "expected_reply": "No.",
+      "punchline": "Because you define my happiness."
     },
     {
-      "setup": "നിനക്ക് കോളേജ് ലൈഫ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "ആ ലൈഫിൽ നിന്നെ കൂടി കിട്ടിയപ്പോൾ അത് പെർഫെക്റ്റ് ആയി."
+      "setup": "Are you a biology lecture?",
+      "expected_reply": "No.",
+      "punchline": "Because you make my heart beat faster."
     },
     {
-      "setup": "നീ ഒരു ഇൻവിറ്റേഷൻ കാർഡ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "എന്റെ ജീവിതത്തിലേക്ക് ഞാൻ നിന്നെ ഇൻവൈറ്റ് ചെയ്യുകയാണ്."
+      "setup": "Are you a graduation ceremony?",
+      "expected_reply": "No.",
+      "punchline": "Because you're the perfect ending to my hard work."
     },
     {
-      "setup": "നിനക്ക് പേപ്പർ വാല്യൂവേഷൻ പേടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്നോടുള്ള എന്റെ പ്രണയത്തിന് ഞാൻ മാർക്കിടുകയാണെങ്കിൽ അത് അൺലിമിറ്റഡ് ആയിരിക്കും."
+      "setup": "Are you algebra?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you make me want to find your X and replace them."
     },
     {
-      "setup": "നീ ഒരു പെൻസിൽ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "എന്റെ തെറ്റുകൾ തിരുത്താൻ നിനക്ക് കഴിയുമോ?"
+      "setup": "Are you a periodic table?",
+      "expected_reply": "No.",
+      "punchline": "Because you've got all the elements of a perfect partner."
     },
     {
-      "setup": "നിനക്ക് ലൈബ്രറി ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്നോട് മിണ്ടാതെ നോക്കിയിരിക്കാൻ എനിക്ക് അവിടെ വരാൻ ഇഷ്ടമാണ്."
+      "setup": "Are you a bookmark?",
+      "expected_reply": "No.",
+      "punchline": "Because you're exactly where I want to start reading again."
     },
     {
-      "setup": "നീ ഒരു സെമിനാർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "നിന്നെ പറ്റി സംസാരിക്കാൻ എനിക്ക് എത്ര നേരം വേണമെങ്കിലും പറ്റും."
+      "setup": "Are you a locker?",
+      "expected_reply": "No.",
+      "punchline": "Because you keep all my secrets safe."
     },
     {
-      "setup": "നിനക്ക് സ്റ്റഡി ടൂർ പോകാറുണ്ടോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "ആ യാത്രയിൽ എന്റെ സീറ്റിന് അടുത്ത് നിനക്ക് ഇരിക്കാൻ പറ്റുമോ?"
+      "setup": "Are you a history textbook?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're full of dates I want to remember."
     },
     {
-      "setup": "നീ ഒരു മെറിറ്റ് സീറ്റ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "നിന്നെ കിട്ടാൻ വേണ്ടി എനിക്ക് എത്ര കഷ്ടപ്പെടാനും തയ്യാറാണ്."
+      "setup": "Are you a school project?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to spend all night working on you."
     },
     {
-      "setup": "നിനക്ക് ഹോസ്റ്റൽ ലൈഫ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ മെസ്സേജ് കാത്തുനിൽക്കുന്നത് പോലെ മറ്റൊരു സുഖം വേറെ ഇല്ല."
+      "setup": "Are you a coffee cup?",
+      "expected_reply": "No.",
+      "punchline": "Because you keep me awake during all-nighters."
     },
     {
-      "setup": "നീ ഒരു കംപൈലർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എന്റെ ഓരോ പ്രവൃത്തിയും വാലിഡേറ്റ് ചെയ്യുന്നു."
+      "setup": "Are you a geometry proof?",
+      "expected_reply": "No.",
+      "punchline": "Because you're logically perfect."
     },
     {
-      "setup": "നിനക്ക് സൈക്കോളജി ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എങ്കിൽ എന്റെ മനസ്സിൽ എന്താണെന്ന് നിനക്ക് ഇപ്പോൾ പറയാൻ പറ്റുമോ?"
+      "setup": "Are you a grammar check?",
+      "expected_reply": "No.",
+      "punchline": "Because you correct my path."
     },
     {
-      "setup": "നീ ഒരു വജ്രം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "നീ എന്റെ എക്സാം എഴുതാൻ സഹായിക്കുമോ?"
+      "setup": "Are you an art class?",
+      "expected_reply": "No.",
+      "punchline": "Because you're a masterpiece."
     },
     {
-      "setup": "നിനക്ക് ടീച്ചേഴ്സിനെ പേടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്നേഹത്തിൽ ഞാൻ തോറ്റുപോയാൽ എന്നെ നീ ശിക്ഷിക്കുമോ?"
+      "setup": "Are you a thesis statement?",
+      "expected_reply": "No.",
+      "punchline": "Because you summarize everything I believe in."
     },
     {
-      "setup": "നീ ഒരു റെക്കോർഡ് ബുക്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "എന്റെ പ്രണയത്തിന്റെ എല്ലാ വിശേഷങ്ങളും നിന്റെ കൈപ്പടയിൽ എഴുതാൻ പറ്റുമോ?"
+      "setup": "Are you a recess bell?",
+      "expected_reply": "No.",
+      "punchline": "Because you are my favorite break."
     },
     {
-      "setup": "നിനക്ക് ലാബ് വോയ്സ് പേടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നീ അടുത്തുണ്ടെങ്കിൽ എനിക്ക് ആത്മവിശ്വാസം കൂടും."
+      "setup": "Are you an economics class?",
+      "expected_reply": "No.",
+      "punchline": "Because you increase my demand."
     },
     {
-      "setup": "നീ ഒരു സ്‌കോളർഷിപ്പ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "നിന്റെ സ്നേഹമാണ് എനിക്ക് കിട്ടാവുന്ന ഏറ്റവും വലിയ അംഗീകാരം."
+      "setup": "Are you a study guide?",
+      "expected_reply": "No.",
+      "punchline": "Because you show me exactly what to focus on."
     },
     {
-      "setup": "നിനക്ക് പ്രൊജക്ട് വർക്ക് ചെയ്യാറുണ്ടോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമ്മുടെ ഭാവി ഒരു നല്ല പ്രൊജക്ട് ആയി നമുക്ക് എടുത്താലോ?"
+      "setup": "Are you a passing grade?",
+      "expected_reply": "No.",
+      "punchline": "Because you're all I need to feel successful."
     },
     {
-      "setup": "നീ ഒരു ഡേറ്റാബേസ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "എന്റെ എല്ലാ ഓർമ്മകളും ഞാൻ നിന്നിൽ സ്റ്റോർ ചെയ്തു വെച്ചിട്ടുണ്ട്."
+      "setup": "Are you a blackboard?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to write our names all over you."
     },
     {
-      "setup": "നിനക്ക് അസൈൻമെന്റ് എഴുതാൻ മടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിനക്ക് വേണ്ടി എത്ര പേജ് വേണമെങ്കിലും പ്രണയലേഖനം എഴുതാൻ എനിക്ക് മടിയില്ല."
+      "setup": "Are you a hall pass?",
+      "expected_reply": "No.",
+      "punchline": "Because you give me permission to go anywhere with you."
     },
     {
-      "setup": "നീ ഒരു ഇന്റേൺഷിപ്പ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "നിന്റെ ഹൃദയത്തിൽ എനിക്ക് ഒരു സ്ഥിരം ജോലി തരുമോ?"
+      "setup": "Are you a syllabus?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to follow your plan for the semester."
     },
     {
-      "setup": "നിനക്ക് ഗ്രൂപ്പ് സ്റ്റഡി ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമുക്ക് രണ്ടുപേർക്കും മാത്രം ഒരു പ്രണയ ഗ്രൂപ്പ് തുടങ്ങിയാലോ?"
+      "setup": "Are you a quiz show?",
+      "expected_reply": "No.",
+      "punchline": "Because you've got all the prize-winning qualities."
     },
     {
-      "setup": "നീ ഒരു നോട്ടിഫിക്കേഷൻ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "നീ വരുമ്പോൾ എന്റെ മനസ്സ് വൈബ്രേറ്റ് ചെയ്യുന്നുണ്ട്."
+      "setup": "Are you a pencil sharpener?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you keep me sharp."
     },
     {
-      "setup": "നിനക്ക് ക്യാമ്പസ് ഇന്റർവ്യൂ പേടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എന്റെ ചോദ്യങ്ങൾക്കെല്ലാം ഉത്തരം തന്നാൽ ഞാൻ നിന്നെ സെലക്ട് ചെയ്യും."
+      "setup": "Are you the dean's list?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're at the top of my list."
     }
   ]
 }

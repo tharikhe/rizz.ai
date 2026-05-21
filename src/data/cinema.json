@@ -3,254 +3,254 @@
   "format": "conversational",
   "lines": [
     {
-      "setup": "നീ ഫഹദ് ഫാസിലിന്റെ ഫാൻ ആണോ?",
-      "expected_reply": "അതെ, എന്താ?",
-      "punchline": "കാരണം നിന്റെ ആ കണ്ണുകൾ വെച്ച് acting ഒന്നും വേണ്ട, you already stole the scene."
+      "setup": "Are you lightning?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're McQueen."
     },
     {
-      "setup": "നമ്മുടെ ലൈഫ് ഒരു സിനിമ ആയിരുന്നെങ്കിൽ നീ ആരാകുമായിരുന്നു?",
-      "expected_reply": "നായിക. നീയോ?",
-      "punchline": "ഞാൻ ആ സിനിമയുടെ ഡയറക്ടർ ആയേനെ, കാരണം നിന്നെ എപ്പോഴും എന്റെ കണ്മുന്നിൽ തന്നെ നിർത്താലോ."
+      "setup": "Is your name Jimmy?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I've Fallon for you."
     },
     {
-      "setup": "നിനക്ക് 'ലൂസിഫർ' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഇഷ്ടമാണ്.",
-      "punchline": "കാരണം നിന്റെ ആ നോട്ടം കണ്ടപ്പോൾ 'നീ ആരാണ്?' എന്ന് എനിക്ക് ചോദിക്കണമെന്നുണ്ട്."
+      "setup": "Are you a movie ticket?",
+      "expected_reply": "No.",
+      "punchline": "Because you're the admission to my happiness."
     },
     {
-      "setup": "നിനക്ക് 'ബാംഗ്ലൂർ ഡേയ്സ്' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഇഷ്ടമാണ്.",
-      "punchline": "എങ്കിൽ നമുക്കൊരുമിച്ച് നമ്മുടേതായ ഒരു 'ഡേയ്സ്' തുടങ്ങിയാലോ?"
+      "setup": "Do you like Marvel?",
+      "expected_reply": "Yes, I do.",
+      "punchline": "Because I love you 3000."
     },
     {
-      "setup": "നിന്റെ കയ്യിൽ ടിക്കറ്റ് ഉണ്ടോ?",
-      "expected_reply": "എന്തിന്?",
-      "punchline": "കാരണം നീ എന്റെ ജീവിതത്തിലെ സൂപ്പർ ഹിറ്റ് സിനിമയുടെ നായികയാകാൻ പോവുകയാണ്."
+      "setup": "Are you a Disney movie?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you look like a dream come true."
     },
     {
-      "setup": "നിനക്ക് മോഹൻലാലിന്റെ സിനിമകൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ലാലേട്ടൻ ഉയിർ!",
-      "punchline": "എങ്കിൽ 'നമുക്ക് പാർക്കാൻ മുന്തിരിത്തോപ്പുകൾ' പോലെ ഒരു ലോകം നമുക്ക് ഉണ്ടാക്കിയാലോ?"
+      "setup": "Do you like Harry Potter?",
+      "expected_reply": "Yes, it's cool.",
+      "punchline": "Because I'm Gryffindor you."
     },
     {
-      "setup": "നിനക്ക് മമ്മൂട്ടിയെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, മെഗാസ്റ്റാർ അല്ലെ!",
-      "punchline": "അദ്ദേഹത്തിന്റെ ഗ്ലാമർ പോലെ തന്നെ നമ്മുടെ പ്രണയത്തിനും എന്നും പ്രായം കുറഞ്ഞുകൊണ്ടിരിക്കും."
+      "setup": "Are you Star Wars?",
+      "expected_reply": "No.",
+      "punchline": "Because Yoda one for me."
     },
     {
-      "setup": "നിനക്ക് 'കുമ്പളങ്ങി നൈറ്റ്സ്' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഷമ്മി ഹീറോയാടാ ഹീറോ!",
-      "punchline": "ഷമ്മി ഹീറോ ആയിരിക്കാം, പക്ഷെ എന്റെ ജീവിതത്തിലെ ഹീറോയിൻ നീ മാത്രമാണ്."
+      "setup": "Are you the Titanic?",
+      "expected_reply": "No, why?",
+      "punchline": "Because I'm sinking fast in your love."
     },
     {
-      "setup": "നിനക്ക് 'ഹൃദയം' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ദർശന സോങ്ങ് ഒക്കെ പൊളിയാ.",
-      "punchline": "നിന്റെ പേരും എന്റെ ഹൃദയത്തിൽ അങ്ങനെ കൊത്തി വെച്ചിട്ടുണ്ട്."
+      "setup": "Are you Spider-Man?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you've got me caught in your web."
     },
     {
-      "setup": "നിനക്ക് 'പ്രേമം' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ജോർജ്ജ് ആൻഡ് മലർ!",
-      "punchline": "നമ്മുടെ സ്റ്റോറി ആ സിനിമയെക്കാൾ വലിയ ഹിറ്റ് ആകും, നീ റെഡി ആണോ?"
+      "setup": "Are you Shrek?",
+      "expected_reply": "No...",
+      "punchline": "Because you make me believe in happily ever after."
     },
     {
-      "setup": "നിനക്ക് 'മിന്നൽ മുരളി' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, സൂപ്പർ ഹീറോ!",
-      "punchline": "നിന്നെ കാണുമ്പോൾ എന്റെ മനസ്സിൽ മിന്നൽ അടിക്കുന്നത് എന്തുകൊണ്ടാണെന്ന് ഇപ്പോൾ മനസ്സിലായി."
+      "setup": "Are you a cinema lobby?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you smell like sweet popcorn and magic."
     },
     {
-      "setup": "നിനക്ക് 'മണിച്ചിത്രത്താഴ്' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ക്ലാസിക്!",
-      "punchline": "നാഗവല്ലി പോലെ നീ എന്റെ ഹൃദയം കീഴടക്കി വെച്ചിരിക്കുകയാണ്."
+      "setup": "Do you like Christopher Nolan movies?",
+      "expected_reply": "Yes, they are mind-bending.",
+      "punchline": "Because I get completely lost in your timeline."
     },
     {
-      "setup": "നിനക്ക് ദുല്ഖർ സൽമാനെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, കുഞ്ഞിക്ക!",
-      "punchline": "'ബാംഗ്ലൂർ ഡേയ്സ്' ലെ അർജുനെ പോലെ നിനക്ക് വേണ്ടി എന്തും ചെയ്യാൻ ഞാനും തയ്യാറാണ്."
+      "setup": "Are you La La Land?",
+      "expected_reply": "No.",
+      "punchline": "Because our story deserves a beautiful soundtrack."
     },
     {
-      "setup": "നിനക്ക് 'ചാർലി' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ആ ക്യാരക്ടർ പൊളിയാ.",
-      "punchline": "ചാർലിയെ പോലെ നീയും എന്റെ മനസ്സിൽ ഒരു വിസ്മയമായി തുടരുന്നു."
+      "setup": "Do you watch anime?",
+      "expected_reply": "Yes, sometimes.",
+      "punchline": "Because you're my absolute main character."
     },
     {
-      "setup": "നിനക്ക് വിനായകനെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, കട്ട സപ്പോർട്ട്!",
-      "punchline": "'കമ്മട്ടിപ്പാടം' പോലെ കട്ടയ്ക്ക് കൂടെ നിൽക്കാൻ ഞാനും ഉണ്ട്."
+      "setup": "Are you a Netflix series?",
+      "expected_reply": "No.",
+      "punchline": "Because I could binge-watch you all weekend."
     },
     {
-      "setup": "നിനക്ക് 'തണ്ണീർമത്തൻ ദിനങ്ങൾ' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, സ്കൂൾ ലൈഫ്!",
-      "punchline": "നമുക്കും അതുപോലെ ഒരു മനോഹരമായ സ്കൂൾ പ്രണയം തുടങ്ങിയാലോ?"
+      "setup": "Are you a Hollywood star?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you deserve your own star on my walk of fame."
     },
     {
-      "setup": "നിനക്ക് 'ആട്' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഷാജി പാപ്പൻ!",
-      "punchline": "പാപ്പൻ മാസ് ആണെങ്കിൽ നീ എന്റെ ജീവിതത്തിലെ ക്ലാസ് ആണ്."
+      "setup": "Are you a director's cut?",
+      "expected_reply": "No.",
+      "punchline": "Because you have all the best parts."
     },
     {
-      "setup": "നിനക്ക് പൃഥ്വിരാജിനെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, രാജുവേട്ടൻ!",
-      "punchline": "അദ്ദേഹത്തിന്റെ ഡയറക്ഷൻ പോലെ നമ്മുടെ ജീവിതവും പെർഫെക്റ്റ് ആയിരിക്കും."
+      "setup": "Are you IMAX?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you make everything look bigger and brighter."
     },
     {
-      "setup": "നിനക്ക് 'ന്നാ താൻ കേസ് കൊട്' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ചാക്കോച്ചൻ!",
-      "punchline": "നീ എന്റെ ഹൃദയം മോഷ്ടിച്ചു എന്ന് പറഞ്ഞ് എനിക്ക് കോടതിയിൽ കേസ് കൊടുക്കേണ്ടി വരുമോ?"
+      "setup": "Do you like Barbie?",
+      "expected_reply": "Yes, it was funny.",
+      "punchline": "Because you're Ken-d of perfect for me."
     },
     {
-      "setup": "നിനക്ക് 'ജയ ജയ ജയ ജയ ഹേ' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ചിരിച്ചു ചത്തു!",
-      "punchline": "നിന്റെ സന്തോഷത്തിന് വേണ്ടി ആ സിനിമയിലേതു പോലെ ഞാനും എന്തും സഹിക്കും."
+      "setup": "Are you a post-credits scene?",
+      "expected_reply": "No.",
+      "punchline": "Because I'll wait till the very end for you."
     },
     {
-      "setup": "നിനക്ക് ടോവിനോ തോമസിനെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, സ്റ്റാർ!",
-      "punchline": "അദ്ദേഹത്തിന്റെ ഡെഡിക്കേഷൻ പോലെ നിനക്കായുള്ള എന്റെ പ്രണയവും 100% ഒറിജിനൽ ആണ്."
+      "setup": "Are you a camera lens?",
+      "expected_reply": "No.",
+      "punchline": "Because you keep me focused."
     },
     {
-      "setup": "നിനക്ക് 'മഹേഷിന്റെ പ്രതികാരം' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, നല്ല സിനിമ.",
-      "punchline": "മഹേഷിന് ജിംസി എങ്ങനെയോ അതുപോലെയാണ് നീ എനിക്ക്."
+      "setup": "Do you like Star Trek?",
+      "expected_reply": "Yes.",
+      "punchline": "Because my love will boldly go where no one has gone before."
     },
     {
-      "setup": "നിനക്ക് 'അങ്കമാലി ഡയറീസ്' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, കട്ട ലോക്കൽ!",
-      "punchline": "ലോക്കൽ ആയാലും ഹൈ ക്ലാസ് ആയാലും നീ എന്റെ കൂടെ ഉണ്ടെങ്കിൽ എല്ലാം സെറ്റാണ്."
+      "setup": "Are you Avatar?",
+      "expected_reply": "No.",
+      "punchline": "Because I see you."
     },
     {
-      "setup": "നിനക്ക് നിവിൻ പോളിയെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, തട്ടത്തിൻ മറയത്ത്!",
-      "punchline": "ആ തട്ടത്തിൻ മറയത്തെ ആയിഷയെ പോലെ നീയും എന്റെ മനസ്സിൽ കയറിക്കൂടി."
+      "setup": "Are you Legally Blonde?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you've totally won my case."
     },
     {
-      "setup": "നിനക്ക് 'കടുവ' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, മാസ്സ് പടം!",
-      "punchline": "നീ എന്റെ ജീവിതത്തിലെ മാസ്സ് ഹീറോയിൻ ആണ്."
+      "setup": "Are you a stunt double?",
+      "expected_reply": "No.",
+      "punchline": "Because you take my breath away in every scene."
     },
     {
-      "setup": "നിനക്ക് 'ഭീഷ്മ പർവ്വം' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, മൈക്കിളപ്പൻ!",
-      "punchline": "മൈക്കിളപ്പൻ പറയുന്ന പോലെ 'ചാമ്പിക്കോ' എന്ന് പറഞ്ഞ് നിന്റെ ഹൃദയം ഞാൻ എടുത്തു."
+      "setup": "Are you a spotlight?",
+      "expected_reply": "No.",
+      "punchline": "Because you always steal the show."
     },
     {
-      "setup": "നിനക്ക് 'മാലിക്' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഫഹദ്!",
-      "punchline": "ആ സിനിമയിലെ കടൽ പോലെ നിന്റെ കണ്ണുകൾക്കും ഒടുങ്ങാത്ത ആഴമുണ്ട്."
+      "setup": "Do you like classic movies?",
+      "expected_reply": "Yes.",
+      "punchline": "Because our love will never go out of style."
     },
     {
-      "setup": "നിനക്ക് നസ്രിയയെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ക്യൂട്ട്!",
-      "punchline": "നീയും നസ്രിയയെ പോലെ ഒരുപാട് ക്യൂട്ട് ആണെന്ന് ആരെങ്കിലും പറഞ്ഞിട്ടുണ്ടോ?"
+      "setup": "Are you a movie script?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to read every line of your story."
     },
     {
-      "setup": "നിനക്ക് 'പറവ' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്നേഹം കിട്ടിയാൽ എനിക്കും ആകാശത്ത് പറക്കാൻ പറ്റും."
+      "setup": "Are you the Oscars?",
+      "expected_reply": "No.",
+      "punchline": "Because you're the highest prize I could win."
     },
     {
-      "setup": "നിനക്ക് 'സുഡാനി ഫ്രം നൈജീരിയ' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഇമോഷണൽ ആണ്.",
-      "punchline": "നിന്റെ സ്നേഹത്തിന് ഭാഷയില്ല, അത് എന്റെ ഹൃദയത്തിന് മാത്രം മനസ്സിലാകുന്ന ഒന്നാണ്."
+      "setup": "Are you a CGI artist?",
+      "expected_reply": "No.",
+      "punchline": "Because you make my dreams look real."
     },
     {
-      "setup": "നിനക്ക് 'ആവേശം' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, രംഗണ്ണൻ പൊളിയല്ലേ!",
-      "punchline": "രംഗണ്ണന്റെ ആവേശം പോലെ നിന്നെ കാണുമ്പോൾ എന്റെ ഹൃദയത്തിലും ആവേശം വരുന്നു."
+      "setup": "Are you a cliffhanger?",
+      "expected_reply": "Why?",
+      "punchline": "Because you always leave me wanting more."
     },
     {
-      "setup": "നിനക്ക് 'ആടുജീവിതം' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, നജീബ്!",
-      "punchline": "നജീബിന്റെ അതിജീവനം പോലെ നിനക്കായുള്ള എന്റെ ഈ കാത്തിരിപ്പും വിജയത്തിലെത്തും."
+      "setup": "Do you watch The Office?",
+      "expected_reply": "Yes.",
+      "punchline": "Because you are the Pam to my Jim."
     },
     {
-      "setup": "നിനക്ക് 'മഞ്ഞുമ്മൽ ബോയ്സ്' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, കട്ട ഫ്രണ്ട്ഷിപ്പ്!",
-      "punchline": "ആ ഗുണ കേവ് പോലെ ഇരുട്ടിലായാലും നിന്നെ തേടി വരാൻ ഞാൻ റെഡി ആണ്."
+      "setup": "Do you watch Friends?",
+      "expected_reply": "Yes.",
+      "punchline": "Because you're the Monica to my Chandler."
     },
     {
-      "setup": "നിനക്ക് 'ഭ്രമയുഗം' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഹൊറർ!",
-      "punchline": "ഹൊറർ ആണെങ്കിലും നിന്റെ ആ കണ്ണുകളിലെ മാന്ത്രികവലയിൽ ഞാൻ അകപ്പെട്ടു പോയി."
+      "setup": "Are you Twilight?",
+      "expected_reply": "No.",
+      "punchline": "Because I'm unconditionally and irrevocably in love with you."
     },
     {
-      "setup": "നിനക്ക് 'പ്രേമലു' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഭയങ്കര കോമഡി!",
-      "punchline": "ആ സിനിമയിലെ പോലെ ഒരു ക്യൂട്ട് പ്രണയം നമുക്കും തുടങ്ങണ്ടേ?"
+      "setup": "Are you a movie poster?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to hang you on my wall."
     },
     {
-      "setup": "നിനക്ക് കുഞ്ചാക്കോ ബോബനെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, എവർഗ്രീൻ!",
-      "punchline": "അദ്ദേഹത്തിന്റെ ആ എവർഗ്രീൻ ചിരി പോലെ നിന്റെ ചിരിയും എന്നും എന്റെ കൂടെ ഉണ്ടാവണം."
+      "setup": "Are you a golden ticket?",
+      "expected_reply": "No.",
+      "punchline": "Because you got me into Willy Wonka's world of sweetness."
     },
     {
-      "setup": "നിനക്ക് 'ഉസ്താദ് ഹോട്ടൽ' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, സുലൈമാനി!",
-      "punchline": "ഒരു സുലൈമാനി കുടിക്കുമ്പോൾ കിട്ടുന്ന ആ സ്നേഹം നിന്റെ കൂടെ ഇരിക്കുമ്പോൾ എനിക്ക് കിട്ടുന്നു."
+      "setup": "Are you a sound effect?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you make my heart go boom."
     },
     {
-      "setup": "നിനക്ക് 'ചിത്രം' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ലാലേട്ടൻ!",
-      "punchline": "ആ സിനിമയിലെ പാട്ടുകൾ പോലെ നിന്റെ വാക്കുകളും എന്റെ കാതിൽ എന്നും മുഴങ്ങുന്നു."
+      "setup": "Are you a movie franchise?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to make sequels with you forever."
     },
     {
-      "setup": "നിനക്ക് ശോഭനയെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഗ്രേസ്!",
-      "punchline": "നീ നടക്കുമ്പോൾ ശോഭന ഡാൻസ് കളിക്കുന്നത് പോലെ മനോഹരമാണ്."
+      "setup": "Are you a green screen?",
+      "expected_reply": "No, why?",
+      "punchline": "Because with you, I can go anywhere."
     },
     {
-      "setup": "നിനക്ക് 'വന്ദനം' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ആ ലാസ്റ്റ് സീൻ വിഷമമാ.",
-      "punchline": "ആ സിനിമയിലേതു പോലെ എനിക്ക് നിന്നെ മിസ്സ് ആവാൻ വയ്യ, നീ എന്നും കൂടെ വേണം."
+      "setup": "Are you High School Musical?",
+      "expected_reply": "No.",
+      "punchline": "Because we're all in this together."
     },
     {
-      "setup": "നിനക്ക് സായ് പല്ലവിയെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, മലർ മിസ്സ്!",
-      "punchline": "മലർ മിസ്സിന് ജോർജ്ജ് എങ്ങനെയോ അതുപോലെയാണ് നീ എനിക്ക്."
+      "setup": "Are you Lord of the Rings?",
+      "expected_reply": "No.",
+      "punchline": "Because you are my precious."
     },
     {
-      "setup": "നിനക്ക് 'ജോമോന്റെ സുവിശേഷങ്ങൾ' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്നേഹം ഉണ്ടെങ്കിൽ എനിക്കും ഏത് പ്രതിസന്ധിയും മറികടക്കാം."
+      "setup": "Are you Batman?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you are the hero my heart deserves."
     },
     {
-      "setup": "നിനക്ക് 'ആക്ഷൻ ഹീറോ ബിജു' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ പ്രണയത്തിന് മുന്നിൽ ഞാൻ ഒരു ആക്ഷൻ ഹീറോ ആയി മാറാൻ തയ്യാറാണ്."
+      "setup": "Are you a movie rating?",
+      "expected_reply": "No.",
+      "punchline": "Because you're rated G for Gorgeous."
     },
     {
-      "setup": "നിനക്ക് 'ജേക്കബ്ബിന്റെ സ്വർഗ്ഗരാജ്യം' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നീ ഉള്ള ഈ ലോകം തന്നെയാണ് എനിക്ക് സ്വർഗ്ഗരാജ്യം."
+      "setup": "Are you a cinema screen?",
+      "expected_reply": "No.",
+      "punchline": "Because you show me a whole new perspective."
     },
     {
-      "setup": "നിനക്ക് 'സിനിമ' കാണാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എങ്കിൽ നമുക്ക് ഒരുമിച്ച് നമ്മുടെ പ്രണയ സിനിമ തുടങ്ങാം."
+      "setup": "Are you a dialogue?",
+      "expected_reply": "No.",
+      "punchline": "Because I want to memorize you word for word."
     },
     {
-      "setup": "നിനക്ക് പോപ്കോൺ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "ഒരു പടത്തിന് പോയി പോപ്കോൺ പങ്കുവെച്ചു കഴിക്കുമ്പോൾ കിട്ടുന്ന സന്തോഷം വേറെ ഒന്നിനും കിട്ടില്ല."
+      "setup": "Are you a musical?",
+      "expected_reply": "No.",
+      "punchline": "Because you make my heart sing."
     },
     {
-      "setup": "നിനക്ക് 'റോമാഞ്ചം' ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, കട്ട ലോക്കൽ വൈബ്!",
-      "punchline": "ലോക്കൽ വൈബ് ആണെങ്കിലും നിന്റെ മുന്നിൽ എന്റെ സിസ്റ്റം ഫുൾ ഹാങ്ങ് ആയി."
+      "setup": "Are you a movie theme song?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you play in my head all day."
     },
     {
-      "setup": "നിനക്ക് സുരാജ് വെഞ്ഞാറമൂടിനെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ട്രാൻസ്ഫോർമേഷൻ പൊളിയല്ലേ!",
-      "punchline": "അദ്ദേഹത്തിന്റെ അഭിനയം പോലെ നമ്മുടെ ജീവിതവും ഒറിജിനൽ ആയിരിക്കും."
+      "setup": "Are you a film festival?",
+      "expected_reply": "No.",
+      "punchline": "Because you gather all the best feelings in one place."
     },
     {
-      "setup": "നിനക്ക് 'പവിത്രം' സിനിമ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ചേട്ടച്ഛൻ!",
-      "punchline": "ആ സിനിമയിലെ ആഴമുള്ള ബന്ധം പോലെ നിനക്കും എനിക്കും ഇടയിൽ ഒരു വലിയ ബന്ധമുണ്ട്."
+      "setup": "Are you a projectionist?",
+      "expected_reply": "No.",
+      "punchline": "Because you project happiness into my life."
     },
     {
-      "setup": "നിനക്ക് വായന ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമ്മുടെ ലൈഫ് ഒരു വലിയ സിനിമയായി മാറിയാൽ ഞാൻ അതിന്റെ ഫസ്റ്റ് ഡേ ഫസ്റ്റ് ഷോ ടിക്കറ്റ് എടുക്കും."
+      "setup": "Are you a block-buster?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you just broke all the records in my heart."
     }
   ]
 }

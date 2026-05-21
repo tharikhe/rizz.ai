@@ -32,7 +32,7 @@ function App() {
       {/* Minimal Footer */}
       <footer className="py-6 text-center border-t border-black/[0.04] relative z-10">
         <p className="text-[10px] text-dark/20 font-mono uppercase tracking-[0.4em]">
-          made with ❤️ in kerala
+          made with ❤️ by rizz.ai
         </p>
       </footer>
     </div>

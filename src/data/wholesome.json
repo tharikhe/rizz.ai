@@ -3,254 +3,254 @@
   "format": "conversational",
   "lines": [
     {
-      "setup": "നിനക്ക് ചായ ഇഷ്ടമാണോ കാപ്പി ഇഷ്ടമാണോ?",
-      "expected_reply": "ചായ. നിനക്കോ?",
-      "punchline": "എനിക്ക് നിന്നോട് സംസാരിക്കുന്നതാണ് ഏറ്റവും ഇഷ്ടം."
+      "setup": "Do you have a pet?",
+      "expected_reply": "Yes, why?",
+      "punchline": "Because seeing you has given me a whole new leash on life."
     },
     {
-      "setup": "നിനക്ക് നല്ല തണുപ്പുള്ള ഐസ്ക്രീം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഇഷ്ടമാണ്.",
-      "punchline": "പക്ഷെ നിന്റെ ചിരിയോളം തണുപ്പും ആശ്വാസവും മറ്റൊരു സാധനത്തിനും തരാൻ കഴിയില്ല."
+      "setup": "Are you a magician?",
+      "expected_reply": "No, why?",
+      "punchline": "Because whenever I look at you, everyone else disappears."
     },
     {
-      "setup": "നീ ഒരു നക്ഷത്രം ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം പകൽ വെളിച്ചത്തിലും നിന്റെ മുഖം ഇങ്ങനെ തിളങ്ങുന്നുണ്ടല്ലോ."
+      "setup": "Do you have a band-aid?",
+      "expected_reply": "No, why do you need one?",
+      "punchline": "Because my heart skipped a beat when I saw you and I think I need one."
     },
     {
-      "setup": "നിനക്ക് മഴ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, ഒരുപാട്.",
-      "punchline": "കാരണം ഓരോ മഴത്തുള്ളിയും വീഴുമ്പോൾ ഞാൻ നിന്നെ ഓർക്കാറുണ്ട്, അത്രയും പവിത്രമാണ് നീ എനിക്ക്."
+      "setup": "If you were a fruit, what would you be?",
+      "expected_reply": "I don't know, what?",
+      "punchline": "A fine-apple, but a very sweet one."
     },
     {
-      "setup": "നമ്മൾ തമ്മിൽ എപ്പോഴെങ്കിലും വഴക്കിടുമോ?",
-      "expected_reply": "ആർക്കറിയാം, ചിലപ്പോൾ.",
-      "punchline": "വഴക്കിട്ടാലും ഞാൻ നിന്നെ വിട്ടു പോകില്ല, കാരണം നിന്റെ കൂടെയുള്ള ഈ വഴക്കുകൾ പോലും എനിക്ക് പ്രിയപ്പെട്ടതാണ്."
+      "setup": "Do you prefer tea or coffee?",
+      "expected_reply": "Tea, you?",
+      "punchline": "I prefer having a warm conversation with you."
     },
     {
-      "setup": "നിനക്ക് സങ്കടം വരുമ്പോൾ നീ എന്ത് ചെയ്യും?",
-      "expected_reply": "ഒറ്റയ്ക്ക് ഇരിക്കും. നീയോ?",
-      "punchline": "ഞാൻ നിന്റെ അടുത്തു വന്നിരിക്കും, കാരണം നിന്റെ വിഷമം മാറ്റാൻ എനിക്ക് മാത്രമേ കഴിയൂ എന്ന് എനിക്ക് തോന്നും."
+      "setup": "Do you like stars?",
+      "expected_reply": "Yes, they are pretty.",
+      "punchline": "Because you shine brighter than any of them."
     },
     {
-      "setup": "നിനക്ക് രാത്രി ആകാശം കാണാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, നക്ഷത്രങ്ങൾ കാണാൻ നല്ല ഭംഗിയാ.",
-      "punchline": "പക്ഷെ എനിക്ക് നിന്റെ ആ തിളങ്ങുന്ന കണ്ണുകൾ കാണാനാണ് കൂടുതൽ ഇഷ്ടം."
+      "setup": "Do you like rain?",
+      "expected_reply": "Yes, a lot.",
+      "punchline": "Because each drop reminds me of how refreshing you are."
     },
     {
-      "setup": "നിനക്ക് പൂക്കൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, മണം നല്ലതാ.",
-      "punchline": "പക്ഷെ നിന്റെ സ്നേഹത്തിന്റെ അത്രയും സുഗന്ധം മറ്റൊരു പൂവിനും നൽകാൻ കഴിയില്ല."
+      "setup": "Are we going to argue sometimes?",
+      "expected_reply": "Probably, why?",
+      "punchline": "Even if we do, I'll never leave. Your presence is my favorite thing."
     },
     {
-      "setup": "നിനക്ക് ലോകം മുഴുവൻ കാണാൻ ആഗ്രഹമുണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "എന്റെ ലോകം നീയാണ്, നിന്നെ എന്നും കണ്ടിരിക്കാനാണ് എനിക്ക് ആഗ്രഹം."
+      "setup": "What do you do when you are sad?",
+      "expected_reply": "Usually just sleep. You?",
+      "punchline": "I look at your picture, because your smile is my instant cure."
     },
     {
-      "setup": "നിനക്ക് കുട്ടിക്കാലം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, അന്നൊക്കെ നല്ല രസമായിരുന്നു.",
-      "punchline": "നിന്റെ കൂടെയുള്ള ഓരോ നിമിഷവും എനിക്ക് ആ കുട്ടിക്കാലത്തെ സന്തോഷം പോലെയാണ്."
+      "setup": "Do you like looking at the night sky?",
+      "expected_reply": "Yes, it is very relaxing.",
+      "punchline": "I prefer looking at your eyes; they hold a prettier galaxy."
     },
     {
-      "setup": "നിനക്ക് പാട്ട് കേൾക്കാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, മെലഡി പാട്ടുകൾ ഇഷ്ടമാ.",
-      "punchline": "നിന്റെ ശബ്ദമാണ് എനിക്ക് ഏറ്റവും പ്രിയപ്പെട്ട മെലഡി."
+      "setup": "Do you like flowers?",
+      "expected_reply": "Yes, they smell good.",
+      "punchline": "But none of them compare to the bloom of your smile."
     },
     {
-      "setup": "നിനക്ക് ഒരു വീട് പണിയാൻ ആഗ്രഹമുണ്ടോ?",
-      "expected_reply": "ഉണ്ട്, നല്ലൊരു വീട്.",
-      "punchline": "എന്റെ ഹൃദയത്തിൽ നിനക്കായി ഒരു വീട് ഞാൻ നേരത്തെ പണിതു വെച്ചിട്ടുണ്ട്."
+      "setup": "Do you want to travel the world?",
+      "expected_reply": "Yes, I do.",
+      "punchline": "Because my world is right here, next to you."
     },
     {
-      "setup": "നിനക്ക് യാത്രകൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമ്മുടെ ജീവിത യാത്രയിൽ എന്നും എന്റെ കൈ പിടിച്ചു നടക്കാൻ നീ ഉണ്ടാവില്ലേ?"
+      "setup": "Do you miss your childhood?",
+      "expected_reply": "Yes, it was fun.",
+      "punchline": "Being around you gives me that same pure, simple happiness."
     },
     {
-      "setup": "നിനക്ക് തണുപ്പ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "തണുക്കുമ്പോൾ നിനക്ക് എന്റെ സ്നേഹത്തിന്റെ പുതപ്പ് തരാൻ ഞാൻ എപ്പോഴും കൂടെയുണ്ടാവും."
+      "setup": "Do you like listening to songs?",
+      "expected_reply": "Yes, melody songs.",
+      "punchline": "Your voice is my absolute favorite melody."
     },
     {
-      "setup": "നിനക്ക് മധുരം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്നോട് സംസാരിക്കുമ്പോൾ കിട്ടുന്ന ആ മധുരം ലോകത്ത് വേറെ എവിടെയും കിട്ടില്ല."
+      "setup": "Do you want to build a house one day?",
+      "expected_reply": "Yes, a big one.",
+      "punchline": "I've already built a cozy home for you in my heart."
     },
     {
-      "setup": "നിനക്ക് വെളിച്ചം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എന്റെ ഇരുണ്ട ജീവിതത്തിൽ വെളിച്ചമായി വന്നത് നീയാണ്."
+      "setup": "Do you like traveling?",
+      "expected_reply": "Yes.",
+      "punchline": "Will you hold my hand through this long journey of life?"
     },
     {
-      "setup": "നിനക്ക് കാറ്റ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സാമീപ്യം ആ കുളിർകാറ്റ് പോലെയാണ്, എന്നും എനിക്ക് ആശ്വാസം തരുന്ന ഒന്ന്."
+      "setup": "Do you get cold easily?",
+      "expected_reply": "Sometimes, why?",
+      "punchline": "I'll always be there to wrap you in my warmth."
     },
     {
-      "setup": "നിനക്ക് പക്ഷികളെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, അവ സ്വതന്ത്രരല്ലേ.",
-      "punchline": "നമുക്കും ആ പക്ഷികളെ പോലെ സ്നേഹത്തിന്റെ ആകാശത്ത് പറന്നാലോ?"
+      "setup": "Do you like sweet treats?",
+      "expected_reply": "Yes, very much.",
+      "punchline": "Nothing is sweeter than talking to you."
     },
     {
-      "setup": "നിനക്ക് തിരക്ക് ഇഷ്ടമാണോ?",
-      "expected_reply": "അല്ല, എനിക്ക് ശാന്തതയാണ് ഇഷ്ടം.",
-      "punchline": "നിന്റെ കൂടെയുള്ളപ്പോൾ എനിക്ക് കിട്ടുന്ന ആ ശാന്തത മറ്റെവിടെയും കിട്ടില്ല."
+      "setup": "Do you like morning walks?",
+      "expected_reply": "Yes.",
+      "punchline": "I'd walk any distance as long as it's with you."
     },
     {
-      "setup": "നിനക്ക് ഒരു പൂന്തോട്ടം ഉണ്ടോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "സാരമില്ല, നിന്റെ ഓരോ ചിരിയും വിരിയുമ്പോൾ എന്റെ ഹൃദയം ഒരു പൂന്തോട്ടം പോലെയാകും."
+      "setup": "Do you like the wind?",
+      "expected_reply": "Yes, it's nice.",
+      "punchline": "Your presence is like a cool breeze on a hot summer day."
     },
     {
-      "setup": "നിനക്ക് കവിതകൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്നെ കാണുന്ന ഓരോ നിമിഷവും എന്റെ മനസ്സിൽ ഓരോ കവിതകൾ വിരിയുന്നുണ്ട്."
+      "setup": "Do you like birds?",
+      "expected_reply": "Yes, they are free.",
+      "punchline": "Like birds, let's build our own little nest together."
     },
     {
-      "setup": "നിനക്ക് മഴവില്ല് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സാമീപ്യം എന്റെ ജീവിതത്തെ മഴവില്ല് പോലെ വർണ്ണാഭമാക്കുന്നു."
+      "setup": "Do you like quiet places?",
+      "expected_reply": "Yes.",
+      "punchline": "Finding quiet moments with you is my ultimate peace."
     },
     {
-      "setup": "നിനക്ക് ഭക്ഷണം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, നന്നായി കഴിക്കും.",
-      "punchline": "എന്റെ സ്നേഹം കൂടി ചേർത്ത് നിനക്ക് എന്നും ഭക്ഷണം വിളമ്പാൻ എനിക്ക് ആഗ്രഹമുണ്ട്."
+      "setup": "Do you have a garden?",
+      "expected_reply": "No.",
+      "punchline": "That's okay, my heart blooms whenever you smile."
     },
     {
-      "setup": "നിനക്ക് നക്ഷത്രങ്ങളെ നോക്കിയിരിക്കാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നീ അടുത്തുണ്ടെങ്കിൽ നക്ഷത്രങ്ങൾ പോലും എനിക്ക് വേണമെന്ന് തോന്നില്ല."
+      "setup": "Do you like writing poetry?",
+      "expected_reply": "No, it's hard.",
+      "punchline": "That's fine, because you are a living poem to me."
     },
     {
-      "setup": "നിനക്ക് കടൽ തീരം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമ്മുടെ സ്നേഹം ആ കടലിനേക്കാൾ ആഴമുള്ളതും തീരത്തേക്കാൾ വിസ്താരമുള്ളതുമാണ്."
+      "setup": "Do you like rainbows?",
+      "expected_reply": "Yes.",
+      "punchline": "You bring so much color into my gray days."
     },
     {
-      "setup": "നിനക്ക് ഒരു നല്ല സുഹൃത്ത് വേണോ?",
-      "expected_reply": "വേണം.",
-      "punchline": "നിനക്ക് ഒരു സുഹൃത്തായും, കൂട്ടിനായും, നിഴലായും ഞാൻ എപ്പോഴും ഉണ്ടാവും."
+      "setup": "Do you like eating home-cooked meals?",
+      "expected_reply": "Yes.",
+      "punchline": "I'd love to cook for you and make you happy every day."
     },
     {
-      "setup": "നിനക്ക് ഉറങ്ങാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്വപ്നങ്ങളിൽ എന്നും എനിക്ക് ഒരു സ്ഥാനം തരുമോ?"
+      "setup": "Do you like stargazing?",
+      "expected_reply": "Yes, why?",
+      "punchline": "When you are near, the stars aren't the only things glowing."
     },
     {
-      "setup": "നിനക്ക് പുസ്തകങ്ങൾ വായിക്കാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമ്മുടെ പ്രണയകഥ ലോകത്തിലെ ഏറ്റവും സുന്ദരമായ പുസ്തകമായിരിക്കും."
+      "setup": "Do you like the beach?",
+      "expected_reply": "Yes.",
+      "punchline": "Our bond is deeper than the ocean and wider than the shore."
     },
     {
-      "setup": "നിനക്ക് ചിത്രം വരയ്ക്കാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "എന്റെ ജീവിതം എന്ന ഈ കാൻവാസിൽ നീ നിറങ്ങൾ നിറയ്ക്കുമോ?"
+      "setup": "Do you need a good friend?",
+      "expected_reply": "Yes.",
+      "punchline": "I will be your friend, your guide, and your shadow forever."
     },
     {
-      "setup": "നിനക്ക് മാജിക് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നീ എന്നിലേക്ക് വന്നത് തന്നെ ഒരു വലിയ മാജിക് ആയിട്ടാണ് എനിക്ക് തോന്നുന്നത്."
+      "setup": "Do you like sleeping?",
+      "expected_reply": "Yes.",
+      "punchline": "Will you let me be in your happiest dreams?"
     },
     {
-      "setup": "നിനക്ക് പച്ചപ്പ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്നേഹം എന്റെ ജീവിതത്തിൽ എന്നും പച്ചപ്പും സന്തോഷവും തരുന്നു."
+      "setup": "Do you read books?",
+      "expected_reply": "Yes.",
+      "punchline": "I want our life together to be the most beautiful chapter."
     },
     {
-      "setup": "നിനക്ക് ആരെങ്കിലും കാത്തുനിൽക്കുന്നത് ഇഷ്ടമാണോ?",
-      "expected_reply": "അറിയില്ല.",
-      "punchline": "നിനക്ക് വേണ്ടി എത്ര കാലം വേണമെങ്കിലും കാത്തുനിൽക്കാൻ ഞാൻ തയ്യാറാണ്."
+      "setup": "Do you like drawing?",
+      "expected_reply": "A little.",
+      "punchline": "You are the perfect painting in the gallery of my mind."
     },
     {
-      "setup": "നിനക്ക് ഒരു തണൽ വേണോ?",
-      "expected_reply": "എന്തിന്?",
-      "punchline": "ജീവിതത്തിലെ പ്രതിസന്ധികളിൽ നിനക്ക് തണലായി ഞാൻ കൂടെയുണ്ടാവും."
+      "setup": "Do you believe in magic?",
+      "expected_reply": "Yes.",
+      "punchline": "Because meeting you was the most magical moment of my life."
     },
     {
-      "setup": "നിനക്ക് ഒരു താങ്ങ് വേണോ?",
-      "expected_reply": "ഉം.",
-      "punchline": "വീഴാൻ തുടങ്ങുമ്പോൾ നിന്നെ താങ്ങാൻ എന്റെ ഈ കൈകൾ എപ്പോഴും ഉണ്ടാവും."
+      "setup": "Do you like green environments?",
+      "expected_reply": "Yes.",
+      "punchline": "You bring freshness and life to my world."
     },
     {
-      "setup": "നിനക്ക് ഓർമ്മകൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമുക്ക് ഒരുമിച്ച് നല്ല കുറേ ഓർമ്മകൾ ഉണ്ടാക്കിയാലോ?"
+      "setup": "Do you hate waiting?",
+      "expected_reply": "Yes, it's boring.",
+      "punchline": "I don't mind waiting a lifetime just to see you happy."
     },
     {
-      "setup": "നിനക്ക് വെയിലത്ത് നടക്കാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "സാരമില്ല, നിനക്കായി കുട പിടിക്കാൻ ഞാൻ കൂടെയുണ്ടാവും."
+      "setup": "Do you need a shelter?",
+      "expected_reply": "Why?",
+      "punchline": "Through all life's storms, I'll be your safe haven."
     },
     {
-      "setup": "നിനക്ക് മഞ്ഞുതുള്ളികൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ സ്നേഹം ആ മഞ്ഞുതുള്ളി പോലെ നിർമ്മലമാണ്."
+      "setup": "Do you ever feel insecure?",
+      "expected_reply": "Sometimes.",
+      "punchline": "I'll always be here to hold you steady when you're about to fall."
     },
     {
-      "setup": "നിനക്ക് നദികൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമ്മുടെ സ്നേഹം ഒരു നദി പോലെ എന്നും ഒഴുകിക്കൊണ്ടിരിക്കും."
+      "setup": "Do you like making memories?",
+      "expected_reply": "Yes.",
+      "punchline": "Let's make a lifetime of beautiful memories together."
     },
     {
-      "setup": "നിനക്ക് കുന്നുകൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമുക്ക് ഒരുമിച്ച് ആ കുന്നുകളിൽ കയറി ലോകം കാണാം."
+      "setup": "Do you like walking in the sun?",
+      "expected_reply": "No, it's too hot.",
+      "punchline": "That's okay, I'll carry the umbrella and shade you."
     },
     {
-      "setup": "നിനക്ക് ഒരു ഉറപ്പ് വേണോ?",
-      "expected_reply": "എന്ത് ഉറപ്പ്?",
-      "punchline": "ജീവിതകാലം മുഴുവൻ ഞാൻ നിന്റെ കൂടെയുണ്ടാവും എന്ന ഉറപ്പ്."
+      "setup": "Do you like morning dew?",
+      "expected_reply": "Yes.",
+      "punchline": "Your kindness is as pure as the morning dew."
     },
     {
-      "setup": "നിനക്ക് സമാധാനം വേണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ കൂടെയുള്ളപ്പോഴാണ് എനിക്ക് ഏറ്റവും കൂടുതൽ സമാധാനം തോന്നുന്നത്."
+      "setup": "Do you like rivers?",
+      "expected_reply": "Yes.",
+      "punchline": "Like a river, my affection for you flows endlessly."
     },
     {
-      "setup": "നിനക്ക് പുഞ്ചിരി ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ ഓരോ പുഞ്ചിരിയും എന്റെ ദിവസത്തെ സുന്ദരമാക്കുന്നു."
+      "setup": "Do you like hills?",
+      "expected_reply": "Yes.",
+      "punchline": "Let's climb every hill together and look at the world."
     },
     {
-      "setup": "നിനക്ക് ഒരു സമ്മാനം വേണോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "എന്റെ ഹൃദയം തന്നെയാണ് നിനക്ക് തരാൻ കഴിയുന്ന ഏറ്റവും വലിയ സമ്മാനം."
+      "setup": "Do you want a promise?",
+      "expected_reply": "What promise?",
+      "punchline": "A promise that I'll be by your side, no matter what."
     },
     {
-      "setup": "നിനക്ക് ഒരു വജ്രം വേണോ?",
-      "expected_reply": "വേണം.",
-      "punchline": "നീ തന്നെയാണ് എനിക്ക് ലഭിച്ച ഏറ്റവും വലിയ വജ്രം."
+      "setup": "Do you seek peace?",
+      "expected_reply": "Yes.",
+      "punchline": "My heart finds its ultimate peace when I'm with you."
     },
     {
-      "setup": "നിനക്ക് സ്വർണം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ മനസ്സ് ശുദ്ധമായ സ്വർണ്ണമാണെന്ന് എനിക്ക് തോന്നിയിട്ടുണ്ട്."
+      "setup": "Do you like to smile?",
+      "expected_reply": "Yes.",
+      "punchline": "Seeing your smile is the best part of my day."
     },
     {
-      "setup": "നിനക്ക് നല്ല സുഹൃത്തുക്കൾ ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "അവരിലൊരാളായി, അല്ല അതിനേക്കാൾ മേലെയായി എനിക്ക് നിനക്കൊപ്പം നിൽക്കണം."
+      "setup": "Do you want a gift?",
+      "expected_reply": "Sure.",
+      "punchline": "My heart is the most sincere gift I can offer."
     },
     {
-      "setup": "നിനക്ക് ചായ കുടിക്കാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നമുക്ക് ഒരുമിച്ച് ഓരോ ചായ കുടിച്ച് വിശേഷങ്ങൾ പറഞ്ഞിരിക്കാം."
+      "setup": "Do you like diamonds?",
+      "expected_reply": "Yes.",
+      "punchline": "You are more precious than any gem in this world."
     },
     {
-      "setup": "നിനക്ക് ആരെങ്കിലും ശ്രദ്ധിക്കുന്നത് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്നിലെ ചെറിയ കാര്യങ്ങൾ പോലും ശ്രദ്ധിക്കാൻ എനിക്ക് ഒരുപാട് ഇഷ്ടമാണ്."
+      "setup": "Do you like gold?",
+      "expected_reply": "Yes.",
+      "punchline": "Your heart is made of pure gold, and that's what I value."
     },
     {
-      "setup": "നിനക്ക് ഒരു കൂട്ട് വേണോ?",
-      "expected_reply": "വേണം.",
-      "punchline": "നിന്റെ ഈ ജീവിത യാത്രയിൽ എന്നും ഞാൻ നിനക്ക് കൂട്ടായിട്ടുണ്ടാവും."
+      "setup": "Do you have close friends?",
+      "expected_reply": "Yes.",
+      "punchline": "I hope to be the one who makes you feel safest and happiest."
     },
     {
-      "setup": "നിനക്ക് എന്നെ ഇഷ്ടമാണോ?",
-      "expected_reply": "അറിയില്ല.",
-      "punchline": "സാരമില്ല, എനിക്ക് നിന്നെ ഒരുപാട് ഇഷ്ടമാണ്, അത് മാത്രം അറിഞ്ഞാൽ മതി."
+      "setup": "Do you like hot chocolate?",
+      "expected_reply": "Yes.",
+      "punchline": "It's warm and sweet, but not as warm as your embrace."
     }
   ]
 }

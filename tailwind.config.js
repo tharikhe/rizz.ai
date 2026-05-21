@@ -15,7 +15,7 @@ export default {
       },
       fontFamily: {
         mono: ['"DM Mono"', 'monospace'],
-        malayalam: ['"Noto Sans Malayalam"', 'sans-serif'],
+        sans: ['"Outfit"', 'sans-serif'],
       },
       keyframes: {
         scan: {

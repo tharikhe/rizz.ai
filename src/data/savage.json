@@ -3,254 +3,254 @@
   "format": "conversational",
   "lines": [
     {
-      "setup": "നിനക്ക് CPR ചെയ്യാൻ അറിയാമോ?",
-      "expected_reply": "ഇല്ല, എന്താ?",
-      "punchline": "Damn, cause you just took my breath away and now I'm in trouble."
+      "setup": "I don't normally chase people...",
+      "expected_reply": "No?",
+      "punchline": "But for you I'd put my crocs in sport mode."
     },
     {
-      "setup": "നിനക്ക് കണ്ണാടി കാണാൻ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, എന്താ?",
-      "punchline": "ഭാഗ്യം, നിനക്കെങ്കിലും നിന്റെ ആ ഭംഗി കാണാൻ പറ്റുന്നുണ്ടല്ലോ. ബാക്കിയുള്ളവർ എല്ലാം കണ്ണ് തള്ളി നിൽക്കുകയാണ്."
+      "setup": "Aren't you worried about global warming?",
+      "expected_reply": "Why?",
+      "punchline": "Because you're making it hot in here."
     },
     {
-      "setup": "നീ ഒരു ഫോട്ടോഗ്രാഫർ ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "കാരണം എപ്പോ നിന്നെ കണ്ടാലും ഞാൻ ഒന്ന് ഫ്രീസ് ആയി പോവുന്നു."
+      "setup": "Is your dad a boxer?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're a knockout!"
     },
     {
-      "setup": "നിന്റെ അച്ഛൻ ഒരു ടെററിസ്റ്റ് ആണോ?",
-      "expected_reply": "അല്ല, എന്താ അങ്ങനെ ചോദിച്ചത്?",
-      "punchline": "കാരണം നീ എന്റെ സമാധാനം എല്ലാം നശിപ്പിച്ചു."
+      "setup": "Are you a parking ticket?",
+      "expected_reply": "Why?",
+      "punchline": "Because you've got 'fine' written all over you, but I'd rather pay you off."
     },
     {
-      "setup": "നിനക്ക് എയർ കണ്ടീഷണർ ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ, എന്താ?",
-      "punchline": "കാരണം നിന്നെ കാണുമ്പോൾ എന്റെ ഹാർട്ട് ഒന്ന് കൂൾ ആവാൻ വേണ്ടിയായിരുന്നു."
+      "setup": "Do you have a band-aid?",
+      "expected_reply": "Why?",
+      "punchline": "Because I hurt myself falling for you, and it's your fault."
     },
     {
-      "setup": "നിനക്ക് വല്ല അസുഖവും ഉണ്ടോ?",
-      "expected_reply": "ഇല്ല, എന്താ?",
-      "punchline": "പിന്നെ എന്തിനാ നീ എന്റെ മനസ്സിൽ ഇങ്ങനെ ഇരുന്ന് എന്നെ ഭ്രാന്ത് പിടിപ്പിക്കുന്നത്?"
+      "setup": "Do you know CPR?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you just took my breath away, and honestly, you owe me some air."
     },
     {
-      "setup": "നീ ഒരു കൊലയാളി ആണോ?",
-      "expected_reply": "അല്ല, എന്താ?",
-      "punchline": "പിന്നെ എങ്ങനെയാ നിന്റെ ആ നോട്ടം കൊണ്ട് എന്നെ കൊന്നു കൊലവിളിക്കുന്നത്?"
+      "setup": "Is it hot in here?",
+      "expected_reply": "No.",
+      "punchline": "Then it must just be your presence, because you're burning me up."
     },
     {
-      "setup": "നിനക്ക് ഒരു ജോലി ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "സാരമില്ല, എന്റെ ഹൃദയത്തിൽ നിനക്ക് ഒരു ഫുൾടൈം ജോലി ഞാൻ തരാം."
+      "setup": "Are you a magician?",
+      "expected_reply": "No, why?",
+      "punchline": "Because every time I look at you, everyone else gets boring."
     },
     {
-      "setup": "നീ ഒരു വില്ലൻ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എന്റെ എല്ലാ പ്ലാനും പൊളിച്ചു കയ്യിൽ തന്നു."
+      "setup": "Do you like raisins?",
+      "expected_reply": "No.",
+      "punchline": "How about a date that you actually won't regret?"
     },
     {
-      "setup": "നിനക്ക് നീന്താൻ അറിയാമോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "ഭാഗ്യം, അല്ലെങ്കിൽ നിന്റെ ആ പ്രണയക്കടലിൽ നീ നീന്തി രക്ഷപ്പെട്ടേനെ."
+      "setup": "Are you a bank loan?",
+      "expected_reply": "No.",
+      "punchline": "Good, because you've got my interest but I'm not paying it back."
     },
     {
-      "setup": "നീ ഒരു ഹാക്കർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "പിന്നെ എങ്ങനെയാ നീ എന്റെ പാസ്‌വേഡ് ഒന്നുമില്ലാതെ ഹൃദയം ഹാക്ക് ചെയ്തത്?"
+      "setup": "Are you a camera?",
+      "expected_reply": "No.",
+      "punchline": "Because you make me smile, which is extremely rare for someone like me."
     },
     {
-      "setup": "നിനക്ക് ദേഷ്യം വരുമോ?",
-      "expected_reply": "വരും.",
-      "punchline": "നിന്റെ ആ ദേഷ്യം പോലും കാണാൻ നല്ല ഭംഗിയാണല്ലോ, അതാണ് എന്റെ പ്രശ്നം."
+      "setup": "Is your name Google?",
+      "expected_reply": "No.",
+      "punchline": "Because you have everything I was searching for, plus a few things I didn't know I wanted."
     },
     {
-      "setup": "നീ ഒരു കള്ളനാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "പിന്നെ എന്തിനാ എന്റെ ഉറക്കം നീ ഇങ്ങനെ മോഷ്ടിച്ചു കൊണ്ടുപോകുന്നത്?"
+      "setup": "Are you a campfire?",
+      "expected_reply": "No.",
+      "punchline": "Because you're hot, but I'm not afraid to get burned."
     },
     {
-      "setup": "നിനക്ക് ഭാരം എടുക്കാൻ പറ്റുമോ?",
-      "expected_reply": "പറ്റും.",
-      "punchline": "എങ്കിൽ എന്റെ ഈ പ്രണയത്തിന്റെ ഭാരം കൂടി നിനക്ക് ഒന്ന് ചുമക്കാമോ?"
+      "setup": "Do you have a map?",
+      "expected_reply": "No.",
+      "punchline": "Because I'm lost in your eyes and I don't even care about finding my way back."
     },
     {
-      "setup": "നീ ഒരു കൊടുങ്കാറ്റാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ വരുമ്പോൾ എന്റെ മനസ്സിലെ എല്ലാം ആകെ തകിടം മറിയുകയാണ്."
+      "setup": "Do you play football?",
+      "expected_reply": "No.",
+      "punchline": "Because you just tackled my heart, and it's a red card offense."
     },
     {
-      "setup": "നിനക്ക് ലൈസൻസ് ഉണ്ടോ?",
-      "expected_reply": "എന്തിന്?",
-      "punchline": "കാരണം നീ ഇത്രയും സുന്ദരിയായി നടക്കുന്നത് ഒരു കുറ്റമാണ്."
+      "setup": "Are you a keyboard?",
+      "expected_reply": "No.",
+      "punchline": "Because you might just be my type, but I'm definitely yours."
     },
     {
-      "setup": "നീ ഒരു ഡോക്ടർ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "പിന്നെ എങ്ങനെയാ നിന്റെ ഒരു ചിരി കൊണ്ട് എന്റെ എല്ലാ സങ്കടവും മാറുന്നത്?"
+      "setup": "Is your father a baker?",
+      "expected_reply": "No.",
+      "punchline": "Because you've got a sweet set of buns, and I'm hungry."
     },
     {
-      "setup": "നിനക്ക് പാട്ട് പാടാൻ അറിയാമോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "സാരമില്ല, നിന്റെ ശ്വാസം കേൾക്കുന്നത് തന്നെ എനിക്ക് ഒരു സംഗീതമാണ്."
+      "setup": "Are you a thief?",
+      "expected_reply": "No.",
+      "punchline": "Because you stole my heart, and I'm calling the cops unless you buy me dinner."
     },
     {
-      "setup": "നീ ഒരു വജ്രം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം വജ്രത്തിന് പോലും നിന്റെ അത്രയും തിളക്കമില്ല."
+      "setup": "Do you believe in love at first sight?",
+      "expected_reply": "Maybe.",
+      "punchline": "Or should I walk past again and look even better?"
     },
     {
-      "setup": "നിനക്ക് സമയം ഉണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "നിന്റെ ജീവിതം മുഴുവൻ എന്റെ കൂടെ പാഴാക്കാൻ നീ തയ്യാറാണോ?"
+      "setup": "Are you tired?",
+      "expected_reply": "Yes.",
+      "punchline": "You should be, because you've been living rent-free in my mind all day."
     },
     {
-      "setup": "നീ ഒരു മാന്ത്രികനാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "പിന്നെ എങ്ങനെയാ നീ എന്നെ കണ്ടില്ലെന്ന് നടിച്ചു നടക്കുന്നത്?"
+      "setup": "Are you an electrician?",
+      "expected_reply": "No.",
+      "punchline": "Because you're sparking my interest, and it's dangerous."
     },
     {
-      "setup": "നിനക്ക് ഫൈൻ അടിക്കാൻ പറ്റുമോ?",
-      "expected_reply": "എന്തിന്?",
-      "punchline": "കാരണം നീ എന്റെ ഹൃദയമിടിപ്പ് കൂട്ടി നിയമം ലംഘിച്ചു."
+      "setup": "Do you have a sunburn?",
+      "expected_reply": "No.",
+      "punchline": "Or are you always this smoking hot?"
     },
     {
-      "setup": "നീ ഒരു ആപ്പാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ കണ്ടാൽ ഉടൻ എന്റെ സിസ്റ്റം ഹാങ്ങ് ആവുന്നു."
+      "setup": "Are you a magnet?",
+      "expected_reply": "No.",
+      "punchline": "Because I'm drawn to you, and I can't even fight it."
     },
     {
-      "setup": "നിനക്ക് ചിത്രം വരയ്ക്കാൻ അറിയാമോ?",
-      "expected_reply": "ഇല്ല.",
-      "punchline": "സാരമില്ല, എന്റെ ഹൃദയത്തിൽ നീ ആഴത്തിൽ പതിഞ്ഞിട്ടുണ്ട്."
+      "setup": "Is your name Autumn?",
+      "expected_reply": "No.",
+      "punchline": "Because I'm falling for you, and it's going to be a messy landing."
     },
     {
-      "setup": "നീ ഒരു തീയാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്റെ അടുത്തു വരുമ്പോൾ ഞാൻ ഉരുകുകയാണ്."
+      "setup": "Do you like science?",
+      "expected_reply": "A bit.",
+      "punchline": "Because we have explosive chemistry, and I'm ready to blow things up."
     },
     {
-      "setup": "നിനക്ക് വാല് ഉണ്ടോ?",
-      "expected_reply": "ഇല്ല, എന്താ?",
-      "punchline": "ഭാഗ്യം, എനിക്ക് നിന്നെ വാലാട്ടാൻ ഇഷ്ടമല്ല, കൂടെ നിർത്താൻ ആണ് ഇഷ്ടം."
+      "setup": "Are you a light bulb?",
+      "expected_reply": "No.",
+      "punchline": "Because you make my future look blindingly bright."
     },
     {
-      "setup": "നീ ഒരു പുസ്തകം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്റെ മുഖം കണ്ടാൽ എനിക്ക് എല്ലാം വായിക്കാൻ പറ്റുന്നുണ്ട്."
+      "setup": "Do you like coffee?",
+      "expected_reply": "Yes.",
+      "punchline": "Because I like you hot, sweet, and keeping me up all night."
     },
     {
-      "setup": "നിനക്ക് സ്വർണം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ മനസ്സ് സ്വർണ്ണമാണെന്ന് ഞാൻ വിശ്വസിക്കില്ല, കാരണം സ്വർണ്ണത്തിന് പോലും ഇത്രയും ഗുണമില്ല."
+      "setup": "Are you a license?",
+      "expected_reply": "No.",
+      "punchline": "Because you're driving me crazy, and I don't even have a permit for this ride."
     },
     {
-      "setup": "നീ ഒരു കടലാസ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം എന്റെ ജീവിതത്തിലെ വിശേഷങ്ങൾ എല്ലാം നിനക്ക് എഴുതി തരാൻ എനിക്ക് ആഗ്രഹമുണ്ട്."
+      "setup": "Are you a puzzle?",
+      "expected_reply": "No.",
+      "punchline": "Because you're complicated, but I'm determined to solve you."
     },
     {
-      "setup": "നിനക്ക് കവിതകൾ ഇഷ്ടമാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "സാരമില്ല, നിന്നെ കാണുമ്പോൾ എനിക്ക് തന്നെ കവിത വരുന്നുണ്ട്."
+      "setup": "Are you a coin?",
+      "expected_reply": "No.",
+      "punchline": "Because you're heads above anyone else I've ever met."
     },
     {
-      "setup": "നീ ഒരു അലാം ക്ലോക്ക് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ വന്നാൽ പിന്നെ എനിക്ക് ഉറങ്ങാൻ പറ്റില്ല."
+      "setup": "Are you an angel?",
+      "expected_reply": "No.",
+      "punchline": "Because heaven must be pretty empty now that you're down here causing trouble."
     },
     {
-      "setup": "നിനക്ക് ഐസ്ക്രീം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്റെ ആ തണുത്ത മനോഭാവം എനിക്ക് വല്ലാതെ പിടിക്കുന്നുണ്ട്."
+      "setup": "Do you like photography?",
+      "expected_reply": "Yes.",
+      "punchline": "Because I can definitely picture us making people jealous."
     },
     {
-      "setup": "നീ ഒരു ഭൂപടം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്റെ ഹൃദയത്തിലേക്കുള്ള വഴി എനിക്ക് ഇനിയും കണ്ടുപിടിക്കാൻ പറ്റിയിട്ടില്ല."
+      "setup": "Are you a flame?",
+      "expected_reply": "No.",
+      "punchline": "Because you're playing with fire, and I'm the match."
     },
     {
-      "setup": "നിനക്ക് ഡ്രൈവിംഗ് അറിയാമോ?",
-      "expected_reply": "അറിയാം.",
-      "punchline": "സാരമില്ല, എന്റെ ഹൃദയത്തിലേക്ക് ഓടിച്ചു കയറ്റാൻ നിനക്ക് പ്രത്യേക പരീക്ഷയൊന്നും വേണ്ട."
+      "setup": "Are you a home?",
+      "expected_reply": "No.",
+      "punchline": "Because I feel like crashing at your place permanently."
     },
     {
-      "setup": "നീ ഒരു സമുദ്രം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്റെ പ്രണയത്തിൽ മുങ്ങി ചാവാനും എനിക്ക് സന്തോഷമേയുള്ളൂ."
+      "setup": "Are you a mirror?",
+      "expected_reply": "No.",
+      "punchline": "Because when I look at you, I see someone who could do way better, but you're stuck with me."
     },
     {
-      "setup": "നിനക്ക് വെളിച്ചം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "പിന്നെ എന്തിനാ നീ എന്റെ കണ്ണ് ഇങ്ങനെ മഞ്ഞപ്പിക്കുന്നത്?"
+      "setup": "Are you a ticket?",
+      "expected_reply": "No.",
+      "punchline": "Because you've got 'VIP' written all over you, and I'm stepping past the velvet rope."
     },
     {
-      "setup": "നീ ഒരു പാചകക്കാരനാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "പിന്നെ എങ്ങനെയാ നീ എന്റെ സമാധാനം ഇങ്ങനെ ഇഞ്ചിഞ്ചായി അരിയുന്നത്?"
+      "setup": "Are you a storm?",
+      "expected_reply": "No.",
+      "punchline": "Because you're about to make a total mess of my life, and I'm ready for it."
     },
     {
-      "setup": "നിനക്ക് തണുപ്പ് ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "നിന്നെ കാണുമ്പോൾ എന്റെ ഹൃദയം ഫ്രീസർ പോലെ ആവുന്നുണ്ട്."
+      "setup": "Do you have the time?",
+      "expected_reply": "Yes.",
+      "punchline": "Good, because I want to make sure you know exactly when you fell for me."
     },
     {
-      "setup": "നീ ഒരു നക്ഷത്രം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നക്ഷത്രങ്ങൾ ആകാശത്താണ്, നീ എന്റെ കൂടെയും."
+      "setup": "Are you a gold mine?",
+      "expected_reply": "No.",
+      "punchline": "Because I'm digging your vibe, and I'm about to get rich."
     },
     {
-      "setup": "നിനക്ക് സംസാരിക്കാൻ മടിയാണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "പിന്നെ എന്തിനാ നിന്റെ കണ്ണുകൾ ഇത്രയധികം കാര്യങ്ങൾ പറയുന്നത്?"
+      "setup": "Are you a star?",
+      "expected_reply": "No.",
+      "punchline": "Because you're light-years ahead of the competition."
     },
     {
-      "setup": "നീ ഒരു പെയിന്റിംഗ് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്നെ നോക്കിയിരിക്കാൻ എനിക്ക് ടിക്കറ്റ് എടുക്കേണ്ടി വരുന്നില്ലല്ലോ."
+      "setup": "Do you like sweet things?",
+      "expected_reply": "Yes.",
+      "punchline": "Then you're going to love having me around."
     },
     {
-      "setup": "നിനക്ക് സിഗരറ്റ് വലിക്കാറുണ്ടോ?",
-      "expected_reply": "ഇല്ല, അത് ചീത്ത ശീലമാണ്.",
-      "punchline": "സാരമില്ല, നിന്റെ പ്രണയം തന്നെ എനിക്ക് ഒരു വലിയ ലഹരിയാണ്."
+      "setup": "Are you a ticket?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're going to cost me a lot of money, but you're worth it."
     },
     {
-      "setup": "നീ ഒരു വോളിബോൾ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എന്റെ ഹൃദയം വെച്ച് സർവ്വ് ചെയ്തുകൊണ്ടിരിക്കുകയാണ്."
+      "setup": "Are you a diamond?",
+      "expected_reply": "No.",
+      "punchline": "Because you're tough, beautiful, and completely out of everyone else's budget."
     },
     {
-      "setup": "നിനക്ക് ഉയരം പേടിയാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "സാരമില്ല, എന്റെ പ്രണയത്തിന്റെ അത്രയും ഉയരത്തിൽ ഞാൻ നിന്നെ താങ്ങാൻ ഉണ്ടാവും."
+      "setup": "Are you a genie?",
+      "expected_reply": "No.",
+      "punchline": "Because you're about to grant me my three wishes, starting with your number."
     },
     {
-      "setup": "നീ ഒരു വാച്ച് ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നിന്റെ ചിരി കണ്ടാൽ എന്റെ സമയം അവിടെ നിൽക്കും."
+      "setup": "Do you play soccer?",
+      "expected_reply": "No.",
+      "punchline": "Because you're a keeper, but I'm ready to score anyway."
     },
     {
-      "setup": "നിനക്ക് മധുരം ഇഷ്ടമാണോ?",
-      "expected_reply": "അതെ.",
-      "punchline": "സാരമില്ല, നിന്റെ ആ ചെറിയ കയ്പ്പുള്ള നോട്ടം എനിക്ക് ഭയങ്കര ഇഷ്ടമാണ്."
+      "setup": "Are you an alarm clock?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you're extremely annoying, but I still can't start my day without you."
     },
     {
-      "setup": "നീ ഒരു സിംഹം ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എന്റെ ഹൃദയം ഭരിക്കുകയാണ്."
+      "setup": "Are you a chef?",
+      "expected_reply": "No.",
+      "punchline": "Because you're serving looks, and I'm ready to eat."
     },
     {
-      "setup": "നിനക്ക് വിശക്കാറുണ്ടോ?",
-      "expected_reply": "ഉണ്ട്.",
-      "punchline": "എന്റെ തല തിന്നുന്നതിൽ പരം വലിയൊരു വിശപ്പൊന്നും നിനക്ക് ഉണ്ടാവില്ല."
+      "setup": "Are you a challenge?",
+      "expected_reply": "Maybe, why?",
+      "punchline": "Because I love winning, and you look like the grand prize."
     },
     {
-      "setup": "നീ ഒരു ഡ്രോൺ ആണോ?",
-      "expected_reply": "അല്ല.",
-      "punchline": "കാരണം നീ എപ്പോഴും എന്റെ മുകളിൽ ഇങ്ങനെ വട്ടമിട്ടു പറക്കുകയാണ്."
+      "setup": "Are you a spotlight?",
+      "expected_reply": "No.",
+      "punchline": "Because you make everyone else in this room look like background extras."
     },
     {
-      "setup": "നിനക്ക് ഈ ഒരു ലൈൻ ഇഷ്ടമായോ?",
-      "expected_reply": "അറിയില്ല.",
-      "punchline": "ഇഷ്ടപ്പെട്ടാലും ഇല്ലെങ്കിലും നീ എന്റെ കൂടെ ഉണ്ടായാൽ മതി."
+      "setup": "Are you a pilot?",
+      "expected_reply": "No, why?",
+      "punchline": "Because you've got my head in the clouds, and I don't want to land."
     }
   ]
 }
